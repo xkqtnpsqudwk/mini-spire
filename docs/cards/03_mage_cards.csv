@@ -1,0 +1,76 @@
+﻿card_id,name_ko,name_en,affiliation,type,rarity,cost,upgraded_cost,base_effect,upgraded_effect,keywords,vfx_style,anim_motion,art_sprite_key,shop_price,implemented
+arcane_bolt,비전 화살,Arcane Bolt,MAGE,ATTACK,BASIC,1,1,"피해 7, 방어도 +3","피해 10, 방어도 +4",,ARCANE_BOLT,CAST_CHANNEL,art_inflame,60,Y
+mage_defend,마력 장막,Mana Ward,MAGE,SKILL,BASIC,1,1,방어도 +5,방어도 +8,,SHIELD,FORTIFY_STANCE,art_defend,45,Y
+mana_surge,마력 폭풍,Mana Surge,MAGE,ATTACK,BASIC,2,2,"피해 5 × 2, 드로우 1","피해 7 × 2, 드로우 1","연타,드로우",ARCANE_BOLT,MULTI_DASH,art_adrenaline,85,Y
+frost_spark,서리 불꽃,Frost Spark,MAGE,SKILL,BASIC,0,0,"방어도 +3, 적 약화 1","방어도 +5, 적 약화 1","0비용,약화",FROST_ARMOR,CAST_CHANNEL,art_frost_armor,50,Y
+lightning_chain,연쇄 번개,Lightning Chain,MAGE,ATTACK,COMMON,1,1,"피해 8, 취약 1","피해 11, 취약 2",취약,LIGHTNING,CAST_CHANNEL,art_lightning,75,Y
+frost_armor,서리 갑옷,Frost Armor,MAGE,SKILL,COMMON,1,1,"방어도 +7, 가시 +2","방어도 +10, 가시 +3",가시,FROST_ARMOR,FORTIFY_STANCE,art_frost_armor,75,Y
+ball_lightning,구체 번개,Ball Lightning,MAGE,ATTACK,COMMON,1,1,"피해 7, 턴 종료 추가 번개 피해 3","피해 10, 턴 종료 번개 피해 4",번개,LIGHTNING,CAST_CHANNEL,art_lightning,60,Y
+barrage,마력 집중포화,Barrage,MAGE,ATTACK,COMMON,1,1,피해 4 × (보유 버프 수 + 1),피해 6 × (보유 버프 수 + 1),버프시너지,ARCANE_BOLT,MULTI_DASH,art_inflame,60,Y
+beam_cell,광선 세포,Beam Cell,MAGE,ATTACK,COMMON,0,0,"피해 3, 취약 1","피해 4, 취약 2","0비용,취약",ARCANE_BOLT,CAST_CHANNEL,art_lightning,55,Y
+claw_beam,비전 할퀴기,Arcane Claw,MAGE,ATTACK,COMMON,0,0,"피해 3, 이번 전투 모든 비전 할퀴기 피해 +2","피해 5, 모든 비전 할퀴기 +2","성장,0비용",ARCANE_BOLT,LUNGE_SLASH,art_inflame,55,Y
+cold_snap,한파,Cold Snap,MAGE,ATTACK,COMMON,1,1,"피해 6, 방어도 +4","피해 9, 방어도 +6",서리,FROST_ARMOR,CAST_CHANNEL,art_frost_armor,60,Y
+compile_driver,주문 편집,Compile Spell,MAGE,ATTACK,COMMON,1,1,"피해 7, 활성 상태 종류당 드로우 1","피해 10, 활성 상태 종류당 드로우 1",드로우,ARCANE_BOLT,CAST_CHANNEL,art_trance,60,Y
+go_for_the_eyes,눈 노리기,Blinding Ray,MAGE,ATTACK,COMMON,0,0,"피해 3, 적이 공격 의도면 약화 1","피해 4, 적이 공격 의도면 약화 2","0비용,약화",LIGHTNING,CAST_CHANNEL,art_lightning,55,Y
+rebound,반사 주문,Rebound,MAGE,ATTACK,COMMON,1,1,"피해 9, 이번 턴 다음 카드를 뽑을 더미 위로","피해 12, 다음 카드를 뽑을 더미 위로",덱조작,ARCANE_BOLT,CAST_CHANNEL,art_inflame,60,Y
+streamline,유선형 마력,Streamline,MAGE,ATTACK,COMMON,2,2,"피해 15, 사용할 때마다 이번 전투 비용 -1","피해 20, 사용마다 비용 -1",비용감소,LIGHTNING,CAST_CHANNEL,art_lightning,65,Y
+sweeping_beam,광역 광선,Sweeping Beam,MAGE,ATTACK,COMMON,1,1,"피해 6, 드로우 1","피해 9, 드로우 1",드로우,ARCANE_BOLT,CAST_CHANNEL,art_lightning,55,Y
+charge_battery,마력 충전,Mana Charge,MAGE,SKILL,COMMON,1,1,"방어도 +7, 다음 턴 에너지 +1","방어도 +10, 다음 턴 에너지 +1",에너지,SHIELD,FORTIFY_STANCE,art_defend,60,Y
+coolheaded,냉철함,Coolheaded,MAGE,SKILL,COMMON,1,1,"방어도 +4, 드로우 1","방어도 +6, 드로우 2",드로우,FROST_ARMOR,CAST_CHANNEL,art_frost_armor,60,Y
+hologram,환영 투영,Hologram,MAGE,SKILL,COMMON,1,1,"방어도 +3, 버린 더미 카드 1장 손패로 (소멸)","방어도 +5, 버린 더미 카드 1장 손패로",회수,ARCANE_BOLT,CAST_CHANNEL,art_trance,65,Y
+leap,공간 도약,Blink Shield,MAGE,SKILL,COMMON,1,1,방어도 +9,방어도 +12,,FROST_ARMOR,FORTIFY_STANCE,art_frost_armor,55,Y
+recursion,순환 마력,Recursion,MAGE,SKILL,COMMON,1,0,"방어도 +5, 에너지 +1","방어도 +5, 에너지 +1 (비용 0)",에너지,ARCANE_BOLT,CAST_CHANNEL,art_adrenaline,60,Y
+stack_mana,마력 적층,Mana Stack,MAGE,SKILL,COMMON,1,1,버린 더미 카드 수만큼 방어도 획득,버린 더미 카드 수 + 3만큼 방어도,방어시너지,SHIELD,FORTIFY_STANCE,art_iron_wall,60,Y
+steam_barrier,증기 장벽,Steam Barrier,MAGE,SKILL,COMMON,0,0,방어도 +6 (사용할 때마다 -1),방어도 +8 (사용할 때마다 -1),0비용,SMOKE_BOMB,FORTIFY_STANCE,art_smoke_bomb,55,Y
+turbo,과충전,Turbo,MAGE,SKILL,COMMON,0,0,"에너지 +2, 버린 더미에 공허 1장 추가","에너지 +3, 공허 1장 추가","에너지,상태이상",LIGHTNING,POWER_AWAKEN,art_adrenaline,60,Y
+zap_bolt,전격 파편,Zap Bolt,MAGE,ATTACK,COMMON,0,0,"피해 4, 다음 마법 공격 피해 +2","피해 6, 다음 마법 공격 +3",0비용,LIGHTNING,CAST_CHANNEL,art_lightning,55,Y
+ice_shard,얼음 파편,Ice Shard,MAGE,ATTACK,COMMON,1,1,"피해 6, 방어도 +3, 약화 1","피해 8, 방어도 +5, 약화 1","서리,약화",FROST_ARMOR,CAST_CHANNEL,art_frost_armor,60,Y
+mana_focus,마력 응집,Mana Focus,MAGE,SKILL,COMMON,1,1,"이번 턴 힘 +2, 방어도 +4","이번 턴 힘 +3, 방어도 +6",임시힘,BUFF,POWER_AWAKEN,art_inflame,60,Y
+blizzard,눈보라,Blizzard,MAGE,ATTACK,UNCOMMON,1,1,이번 전투 방어도 획득 횟수 × 피해 2,방어도 획득 횟수 × 피해 3,서리시너지,FROST_ARMOR,CAST_CHANNEL,art_frost_armor,85,Y
+bullseye,정조준,Bullseye,MAGE,ATTACK,UNCOMMON,1,1,"피해 8, 취약 2","피해 11, 취약 3",취약,LIGHTNING,CAST_CHANNEL,art_lightning,80,Y
+doom_and_gloom,파멸과 암울,Doom and Gloom,MAGE,ATTACK,UNCOMMON,2,2,"피해 10, 적에게 중독 4","피해 14, 중독 5",암흑,DEBUFF,CAST_CHANNEL,art_poison_nova,85,Y
+ftl,광속 타격,FTL,MAGE,ATTACK,UNCOMMON,0,0,"피해 5, 이번 턴 3장 미만 사용 시 드로우 1","피해 6, 4장 미만 사용 시 드로우 1","0비용,드로우",LIGHTNING,LUNGE_SLASH,art_lightning,80,Y
+melter,용해 광선,Melter,MAGE,ATTACK,UNCOMMON,1,1,적의 모든 방어도 제거 후 피해 10,적 방어도 제거 후 피해 14,방어파괴,METEOR,CAST_CHANNEL,art_meteor,85,Y
+rip_and_tear,찢어발기기,Arcane Rend,MAGE,ATTACK,UNCOMMON,1,1,피해 7 × 2회,피해 9 × 2회,연타,ARCANE_BOLT,MULTI_DASH,art_twin_strike,80,Y
+scrape,마력 긁기,Scrape,MAGE,ATTACK,UNCOMMON,1,1,"피해 7, 드로우 4 (비용 0 아닌 카드는 버림)","피해 10, 드로우 5 (0비용만 유지)",0비용시너지,ARCANE_BOLT,CAST_CHANNEL,art_trance,80,Y
+sunder,분쇄,Sunder,MAGE,ATTACK,UNCOMMON,3,3,"피해 24, 적 처치 시 에너지 +3","피해 32, 처치 시 에너지 +3",처치시에너지,METEOR,HEAVY_SLAM,art_meteor,90,Y
+aggregate,마력 집결,Aggregate,MAGE,SKILL,UNCOMMON,1,1,뽑을 더미 4장당 에너지 +1,뽑을 더미 3장당 에너지 +1,에너지,BUFF,POWER_AWAKEN,art_adrenaline,80,Y
+auto_shields,자동 방어막,Auto-Shields,MAGE,SKILL,UNCOMMON,1,1,방어도가 0일 때 방어도 +11,방어도가 0일 때 방어도 +15,조건부방어,IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,80,Y
+boot_sequence,기동 시퀀스,Arcane Barrier,MAGE,SKILL,UNCOMMON,0,0,"선천성, 방어도 +10 (소멸)","선천성, 방어도 +13 (소멸)","선천성,소멸",FROST_ARMOR,FORTIFY_STANCE,art_frost_armor,85,Y
+chaos,혼돈의 주문,Chaos,MAGE,SKILL,UNCOMMON,1,1,무작위 효과 1회 발동 (피해10/방어10/힘2),무작위 효과 2회 발동,무작위,ARCANE_BOLT,CAST_CHANNEL,art_inflame,80,Y
+chill,냉기 파동,Chill,MAGE,SKILL,UNCOMMON,0,0,"적 약화 2, 방어도 +4 (소멸)","선천성, 약화 2, 방어도 +6 (소멸)","서리,소멸",FROST_ARMOR,CAST_CHANNEL,art_frost_armor,80,Y
+consume,마력 동화,Consume,MAGE,SKILL,UNCOMMON,2,2,"힘 +2, 금속화 +2","힘 +3, 금속화 +3",버프,BUFF,POWER_AWAKEN,art_metallicize,85,Y
+darkness,어둠 응축,Darkness,MAGE,SKILL,UNCOMMON,1,1,"적에게 취약 2, 중독 3","적에게 취약 2, 중독 5",암흑,DEBUFF,CAST_CHANNEL,art_poison_nova,80,Y
+double_energy,에너지 증폭,Double Energy,MAGE,SKILL,UNCOMMON,1,0,현재 에너지 2배 (소멸),"현재 에너지 2배 (비용 0, 소멸)","에너지,소멸",LIGHTNING,POWER_AWAKEN,art_adrenaline,90,Y
+equilibrium,균형,Equilibrium,MAGE,SKILL,UNCOMMON,2,2,"방어도 +13, 이번 턴 손패 유지","방어도 +16, 이번 턴 손패 유지",손패유지,FROST_ARMOR,FORTIFY_STANCE,art_frost_armor,85,Y
+force_field,역장,Force Field,MAGE,SKILL,UNCOMMON,4,4,방어도 +12 (전투 중 사용한 파워당 비용 -1),방어도 +16 (파워당 비용 -1),파워시너지,IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,85,Y
+fusion,핵융합,Fusion,MAGE,SKILL,UNCOMMON,2,1,매 턴 시작 에너지 +1 (2턴 지속),매 턴 에너지 +1 (비용 1),에너지,METEOR,POWER_AWAKEN,art_meteor,90,Y
+genetic_algorithm,진화 방벽,Evolving Ward,MAGE,SKILL,UNCOMMON,1,1,"방어도 +3, 사용마다 영구 +2 (소멸)","방어도 +3, 사용마다 영구 +3 (소멸)","영구성장,소멸",IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,90,Y
+glacier,빙하,Glacier,MAGE,SKILL,UNCOMMON,2,2,"방어도 +12, 가시 +3","방어도 +16, 가시 +4","서리,가시",FROST_ARMOR,FORTIFY_STANCE,art_frost_armor,90,Y
+overclock,오버클럭,Overclock,MAGE,SKILL,UNCOMMON,0,0,"드로우 2, 버린 더미에 화상 1장 추가","드로우 3, 화상 1장 추가","드로우,상태이상",LIGHTNING,CAST_CHANNEL,art_trance,80,Y
+recycle,마력 재활용,Recycle,MAGE,SKILL,UNCOMMON,1,0,"손패 1장 소멸, 그 카드의 비용만큼 에너지 획득",손패 1장 소멸·에너지 획득 (비용 0),"소멸,에너지",BUFF,CAST_CHANNEL,art_adrenaline,85,Y
+reinforced_body,강화 마력체,Reinforced Body,MAGE,SKILL,UNCOMMON,2,2,"남은 에너지 전부 소모, 에너지당 방어도 +7",에너지당 방어도 +9,X비용,IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,85,Y
+reprogram,재설계,Reprogram,MAGE,SKILL,UNCOMMON,1,1,"힘 +2, 방어도 +6","힘 +3, 방어도 +9",버프,BUFF,POWER_AWAKEN,art_inflame,80,Y
+skim,마력 훑기,Skim,MAGE,SKILL,UNCOMMON,1,1,드로우 3,드로우 4,드로우,ARCANE_BOLT,CAST_CHANNEL,art_trance,80,Y
+tempest,폭풍 소환,Tempest,MAGE,SKILL,UNCOMMON,2,2,적에게 번개 피해 5 × 3회 (소멸),피해 6 × 4회 (소멸),"번개,연타",LIGHTNING,CAST_CHANNEL,art_lightning,90,Y
+white_noise,백색 잡음,White Noise,MAGE,SKILL,UNCOMMON,1,0,"무작위 파워 1장 생성 (이번 턴 비용 0, 소멸)","무작위 파워 1장 생성 (비용 0, 소멸)","생성,소멸",ARCANE_BOLT,CAST_CHANNEL,art_inflame,85,Y
+capacitor,마력 축전기,Arcane Capacitor,MAGE,POWER,UNCOMMON,1,1,"턴 종료 시 방어도 +3, 힘 +1","턴 종료 방어도 +4, 힘 +2",지속버프,BUFF,POWER_AWAKEN,art_metallicize,90,Y
+heatsinks,마력 방열판,Arcane Conduit,MAGE,POWER,UNCOMMON,1,1,파워 카드 사용마다 드로우 1,파워 카드 사용마다 드로우 2,파워시너지,ARCANE_BOLT,POWER_AWAKEN,art_trance,90,Y
+meteor_strike,유성 낙하,Meteor Strike,MAGE,ATTACK,RARE,3,3,"피해 24, 에너지 +1","피해 30, 에너지 +1","극딜,에너지",METEOR,METEOR_DROP,art_meteor,115,Y
+all_for_one,하나를 위한 모두,All for One,MAGE,ATTACK,RARE,2,2,"피해 10, 버린 더미의 모든 0비용 카드 손패로","피해 14, 모든 0비용 카드 손패로",0비용시너지,ARCANE_BOLT,HEAVY_SLAM,art_inflame,125,Y
+core_surge,코어 폭주,Core Surge,MAGE,ATTACK,RARE,1,1,"피해 11, 디버프 면역 1회 (소멸)","피해 15, 디버프 면역 1회 (소멸)","면역,소멸",LIGHTNING,CAST_CHANNEL,art_lightning,120,Y
+hyperbeam,하이퍼 빔,Hyperbeam,MAGE,ATTACK,RARE,2,2,"피해 26, 자신의 힘 -2","피해 34, 자신의 힘 -2",극딜,METEOR,METEOR_DROP,art_meteor,125,Y
+amplify,주문 증폭,Amplify,MAGE,SKILL,RARE,1,1,이번 턴 다음 파워 카드 1장 2회 발동,다음 파워 카드 2장 2회 발동,이중발동,ARCANE_BOLT,POWER_AWAKEN,art_inflame,120,Y
+fission,마력 분열,Fission,MAGE,SKILL,RARE,0,0,"에너지 +2, 드로우 2 (소멸)","에너지 +3, 드로우 3 (소멸)","에너지,드로우",LIGHTNING,POWER_AWAKEN,art_adrenaline,130,Y
+multi_cast,다중 시전,Multi-Cast,MAGE,SKILL,RARE,2,2,이번 턴 다음 공격 카드 3회 발동 (소멸),다음 공격 카드 4회 발동 (소멸),다중발동,ARCANE_BOLT,CAST_CHANNEL,art_adrenaline,130,Y
+rainbow,무지개 마력,Rainbow,MAGE,SKILL,RARE,2,2,"피해 8, 방어도 +8, 힘 +1 (소멸)","피해 10, 방어도 +10, 힘 +2",복합,ARCANE_BOLT,CAST_CHANNEL,art_inflame,120,Y
+reboot,마력 재부팅,Reboot,MAGE,SKILL,RARE,0,0,손패·버린 더미 전부 덱에 섞고 드로우 4 (소멸),전부 섞고 드로우 6 (소멸),"리셋,드로우",BUFF,CAST_CHANNEL,art_trance,120,Y
+seek,마력 탐색,Seek,MAGE,SKILL,RARE,0,0,뽑을 더미에서 원하는 카드 1장 손패로 (소멸),원하는 카드 2장 손패로 (소멸),"서치,소멸",ARCANE_BOLT,CAST_CHANNEL,art_trance,135,Y
+biased_cognition,편향된 지성,Biased Cognition,MAGE,POWER,RARE,1,1,"힘 +4, 매 턴 힘 -1","힘 +5, 매 턴 힘 -1",폭발버프,ARCANE_BOLT,POWER_AWAKEN,art_inflame,130,Y
+buffer,마력 완충,Buffer,MAGE,POWER,RARE,2,2,다음 HP 피해 1회 완전 무효화,다음 HP 피해 2회 완전 무효화,피해무효,FROST_ARMOR,POWER_AWAKEN,art_frost_armor,130,Y
+creative_ai,창조적 지성,Creative Mind,MAGE,POWER,RARE,3,2,매 턴 시작 무작위 파워 카드 1장 손패 추가,매 턴 파워 카드 추가 (비용 2),생성,ARCANE_BOLT,POWER_AWAKEN,art_inflame,130,Y
+echo_form,메아리의 형상,Echo Form,MAGE,POWER,RARE,3,3,"휘발성, 매 턴 첫 번째 카드 2회 발동",매 턴 첫 번째 카드 2회 발동 (휘발성 제거),이중발동,ARCANE_BOLT,POWER_AWAKEN,art_adrenaline,140,Y
+electrodynamics,전자기 역학,Electrodynamics,MAGE,POWER,RARE,2,2,매 턴 종료 적에게 번개 피해 6,매 턴 종료 번개 피해 9,"번개,지속딜",LIGHTNING,POWER_AWAKEN,art_lightning,130,Y
+machine_learning,마력 학습,Arcane Study,MAGE,POWER,RARE,1,1,매 턴 시작 드로우 +1,"선천성, 매 턴 시작 드로우 +1",드로우,BUFF,POWER_AWAKEN,art_trance,120,Y
+self_repair,자가 수복,Self Repair,MAGE,POWER,RARE,1,1,전투 종료 시 HP +7 회복,전투 종료 시 HP +10 회복,회복,HEAL,POWER_AWAKEN,art_frost_armor,125,Y
+static_discharge,정전기 방전,Static Discharge,MAGE,POWER,RARE,1,1,HP 피해를 받을 때마다 적에게 번개 피해 6 반격,HP 피해마다 번개 피해 10 반격,반격,LIGHTNING,POWER_AWAKEN,art_lightning,120,Y

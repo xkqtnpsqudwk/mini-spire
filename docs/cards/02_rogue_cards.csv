@@ -1,0 +1,76 @@
+﻿card_id,name_ko,name_en,affiliation,type,rarity,cost,upgraded_cost,base_effect,upgraded_effect,keywords,vfx_style,anim_motion,art_sprite_key,shop_price,implemented
+rogue_strike,단검 타격,Dagger Strike,ROGUE,ATTACK,BASIC,1,1,피해 6,피해 9,,SLASH,LUNGE_SLASH,art_strike,45,Y
+rogue_defend,회피 자세,Evade Stance,ROGUE,SKILL,BASIC,1,1,방어도 +5,방어도 +8,,SHIELD,FORTIFY_STANCE,art_defend,45,Y
+shadow_shiv,그림자 베기,Shadow Shiv,ROGUE,ATTACK,BASIC,0,0,0비용 피해 4,0비용 피해 6,0비용,TWIN_SLASH,LUNGE_SLASH,art_twin_strike,55,Y
+venom_strike,맹독 일격,Venom Strike,ROGUE,ATTACK,BASIC,1,1,"피해 5, 중독 3","피해 7, 중독 4",중독,POISON_NOVA,LUNGE_SLASH,art_poison,70,Y
+twin_strike,쌍격,Twin Strike,ROGUE,ATTACK,COMMON,1,1,피해 4 × 2회,피해 6 × 2회,연타,TWIN_SLASH,MULTI_DASH,art_twin_strike,65,Y
+deadly_poison,독 바르기,Deadly Poison,ROGUE,SKILL,COMMON,1,1,적에게 중독 5,적에게 중독 7,중독,DEBUFF,CAST_CHANNEL,art_poison,70,Y
+bane,맹독 파멸,Bane,ROGUE,ATTACK,COMMON,1,1,"피해 7, 적이 중독 상태면 피해 7 추가","피해 10, 적이 중독이면 10 추가",중독시너지,POISON_NOVA,LUNGE_SLASH,art_poison,60,Y
+dagger_spray,단검 난사,Dagger Spray,ROGUE,ATTACK,COMMON,1,1,피해 4 × 2회 (방어도 무시 1),피해 6 × 2회 (방어도 무시 2),연타,TWIN_SLASH,MULTI_DASH,art_twin_strike,55,Y
+dagger_throw,단검 투척,Dagger Throw,ROGUE,ATTACK,COMMON,1,1,"피해 9, 드로우 1, 손패 1장 버리기","피해 12, 드로우 1, 1장 버리기",버리기,PIERCE,LUNGE_SLASH,art_pommel,60,Y
+flying_knee,날아차기,Flying Knee,ROGUE,ATTACK,COMMON,1,1,"피해 8, 다음 턴 에너지 +1","피해 11, 다음 턴 에너지 +1",에너지,SLASH,LUNGE_SLASH,art_strike,60,Y
+poisoned_stab,독침 찌르기,Poisoned Stab,ROGUE,ATTACK,COMMON,1,1,"피해 6, 중독 3","피해 8, 중독 4",중독,POISON_NOVA,LUNGE_SLASH,art_poison,60,Y
+quick_slash,신속 베기,Quick Slash,ROGUE,ATTACK,COMMON,1,1,"피해 8, 드로우 1","피해 12, 드로우 1",드로우,SLASH,LUNGE_SLASH,art_strike,60,Y
+slice,베어내기,Slice,ROGUE,ATTACK,COMMON,0,0,피해 6,피해 9,0비용,SLASH,LUNGE_SLASH,art_strike,55,Y
+sneaky_strike,기습 타격,Sneaky Strike,ROGUE,ATTACK,COMMON,2,2,"피해 12, 이번 턴 버린 카드 있으면 에너지 +2","피해 16, 버린 카드 있으면 에너지 +2",버리기시너지,PIERCE,LUNGE_SLASH,art_pommel,65,Y
+sucker_punch,기습 펀치,Sucker Punch,ROGUE,ATTACK,COMMON,1,1,"피해 7, 약화 1","피해 9, 약화 2",약화,HEAVY_SMASH,LUNGE_SLASH,art_bash,55,Y
+acrobatics,곡예,Acrobatics,ROGUE,SKILL,COMMON,1,1,"드로우 3, 손패 1장 버리기","드로우 4, 손패 1장 버리기","드로우,버리기",SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,60,Y
+backflip,백플립,Backflip,ROGUE,SKILL,COMMON,1,1,"방어도 +5, 드로우 2","방어도 +8, 드로우 2",드로우,SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,60,Y
+blade_dance,칼날 춤,Blade Dance,ROGUE,SKILL,COMMON,1,1,손패에 그림자 베기 3장 추가,손패에 그림자 베기 4장 추가,단검생성,TWIN_SLASH,SPIN_STRIKE,art_twin_strike,65,Y
+cloak_and_dagger,망토와 단검,Cloak and Dagger,ROGUE,SKILL,COMMON,1,1,"방어도 +6, 그림자 베기 1장 추가","방어도 +6, 그림자 베기 2장 추가",단검생성,SMOKE_BOMB,FORTIFY_STANCE,art_smoke_bomb,60,Y
+deflect,흘려내기,Deflect,ROGUE,SKILL,COMMON,0,0,방어도 +4,방어도 +7,0비용,SHIELD,SMOKE_EVADE,art_defend,55,Y
+dodge_and_roll,구르기 회피,Dodge and Roll,ROGUE,SKILL,COMMON,1,1,"방어도 +4, 다음 턴 방어도 +4","방어도 +6, 다음 턴 방어도 +6",지속방어,SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,60,Y
+outmaneuver,선제 기동,Outmaneuver,ROGUE,SKILL,COMMON,1,1,다음 턴 에너지 +2,다음 턴 에너지 +3,에너지,BUFF,SMOKE_EVADE,art_adrenaline,60,Y
+piercing_wail,날카로운 비명,Piercing Wail,ROGUE,SKILL,COMMON,1,1,이번 턴 적 힘 -6 (소멸),이번 턴 적 힘 -8 (소멸),"힘감소,소멸",INTIMIDATE_WAVE,CAST_CHANNEL,art_intimidate,65,Y
+prepared,사전 준비,Prepared,ROGUE,SKILL,COMMON,0,0,"드로우 1, 손패 1장 버리기","드로우 2, 손패 2장 버리기","드로우,버리기",BUFF,SMOKE_EVADE,art_trance,55,Y
+neutralize,무력화,Neutralize,ROGUE,ATTACK,COMMON,0,0,"피해 3, 약화 1","피해 4, 약화 2","0비용,약화",PIERCE,LUNGE_SLASH,art_pommel,55,Y
+survivor,생존 본능,Survivor,ROGUE,SKILL,COMMON,1,1,"방어도 +8, 손패 1장 버리기","방어도 +11, 손패 1장 버리기",버리기,SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,55,Y
+venom_coat,독 도포,Venom Coat,ROGUE,SKILL,COMMON,0,0,이번 턴 다음 공격 시 중독 3 추가,다음 공격 시 중독 5 추가,중독,POISON_NOVA,CAST_CHANNEL,art_poison,55,Y
+smoke_bomb,연막탄,Smoke Bomb,ROGUE,SKILL,UNCOMMON,1,1,"방어도 +8, 약화 1, 드로우 1","방어도 +11, 약화 2, 드로우 1","약화,드로우",SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,75,Y
+poison_nova,맹독 확산,Poison Nova,ROGUE,POWER,UNCOMMON,1,1,"적에게 중독 4, 약화 2","적에게 중독 6, 약화 3","중독,약화",POISON_NOVA,CAST_CHANNEL,art_poison_nova,95,Y
+all_out_attack,총공격,All-Out Attack,ROGUE,ATTACK,UNCOMMON,1,1,"피해 10, 무작위 손패 1장 버리기","피해 14, 무작위 1장 버리기",버리기,WHIRLWIND,SPIN_STRIKE,art_whirlwind,80,Y
+backstab,암습,Backstab,ROGUE,ATTACK,UNCOMMON,0,0,"선천성, 피해 11 (소멸)","선천성, 피해 15 (소멸)","선천성,소멸",EXECUTE,LUNGE_SLASH,art_execute,85,Y
+choke,목 조르기,Choke,ROGUE,ATTACK,UNCOMMON,2,2,"피해 12, 이번 턴 카드 사용마다 적 HP -3","피해 12, 카드 사용마다 적 HP -5",콤보,DEBUFF,LUNGE_SLASH,art_intimidate,85,Y
+dash,질주,Dash,ROGUE,ATTACK,UNCOMMON,2,2,"방어도 +10, 피해 10","방어도 +13, 피해 13",공방일체,SHIELD_BASH,LUNGE_SLASH,art_body_slam,85,Y
+endless_agony,끝없는 고통,Endless Agony,ROGUE,ATTACK,UNCOMMON,0,0,"뽑을 때 복사본 1장 생성, 피해 4 (소멸)","피해 6 (복사, 소멸)","복사,소멸",TWIN_SLASH,MULTI_DASH,art_twin_strike,80,Y
+eviscerate,내장 파열,Eviscerate,ROGUE,ATTACK,UNCOMMON,3,3,피해 7 × 3회 (이번 턴 버린 카드당 비용 -1),피해 9 × 3회 (버린 카드당 비용 -1),버리기시너지,EXECUTE,MULTI_DASH,art_execute,90,Y
+finisher,마무리 일격,Finisher,ROGUE,ATTACK,UNCOMMON,1,1,이번 턴 사용한 공격 카드 수 × 피해 6,공격 카드 수 × 피해 8,콤보,EXECUTE,MULTI_DASH,art_execute,90,Y
+flechettes,화살비,Flechettes,ROGUE,ATTACK,UNCOMMON,1,1,손패의 스킬 카드 수 × 피해 4,스킬 카드 수 × 피해 6,스킬시너지,PIERCE,MULTI_DASH,art_pommel,80,Y
+heel_hook,발뒤꿈치 걸기,Heel Hook,ROGUE,ATTACK,UNCOMMON,1,1,"피해 5, 적이 약화 상태면 에너지 +1·드로우 1","피해 8, 적이 약화이면 에너지 +1·드로우 1",약화시너지,SLASH,LUNGE_SLASH,art_strike,80,Y
+masterful_stab,정교한 찌르기,Masterful Stab,ROGUE,ATTACK,UNCOMMON,0,0,피해 12 (전투 중 HP 잃을 때마다 비용 +1),피해 16 (HP 잃을 때마다 비용 +1),0비용,PIERCE,LUNGE_SLASH,art_pommel,80,Y
+predator,포식자,Predator,ROGUE,ATTACK,UNCOMMON,2,2,"피해 15, 다음 턴 드로우 +2","피해 20, 다음 턴 드로우 +2",드로우,HEAVY_SMASH,HEAVY_SLAM,art_bash,85,Y
+riddle_with_holes,벌집 만들기,Riddle With Holes,ROGUE,ATTACK,UNCOMMON,2,2,피해 3 × 5회,피해 4 × 5회,다단연타,TWIN_SLASH,MULTI_DASH,art_twin_strike,85,Y
+skewer,꼬챙이,Skewer,ROGUE,ATTACK,UNCOMMON,2,2,"남은 에너지 전부 소모, 에너지당 피해 7",에너지당 피해 10,X비용,PIERCE,MULTI_DASH,art_pommel,85,Y
+blur,잔상,Blur,ROGUE,SKILL,UNCOMMON,1,1,"방어도 +5, 다음 턴 방어도 유지","방어도 +8, 다음 턴 방어도 유지",방어도유지,SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,85,Y
+bouncing_flask,튀는 독병,Bouncing Flask,ROGUE,SKILL,UNCOMMON,2,2,적에게 중독 3 × 3회,적에게 중독 3 × 4회,중독,POISON_NOVA,CAST_CHANNEL,art_poison_nova,85,Y
+calculated_gamble,계산된 도박,Calculated Gamble,ROGUE,SKILL,UNCOMMON,0,0,모든 손패 버리고 같은 수만큼 드로우 (소멸),모든 손패 버리고 드로우 (소멸 제거),"버리기,드로우",BUFF,SMOKE_EVADE,art_trance,85,Y
+catalyst,촉매,Catalyst,ROGUE,SKILL,UNCOMMON,1,1,적의 중독 2배 (소멸),적의 중독 3배 (소멸),"중독배수,소멸",POISON_NOVA,CAST_CHANNEL,art_poison_nova,95,Y
+concentrate,집중,Concentrate,ROGUE,SKILL,UNCOMMON,0,0,"손패 3장 버리기, 에너지 +2","손패 2장 버리기, 에너지 +2","버리기,에너지",BUFF,POWER_AWAKEN,art_adrenaline,75,Y
+crippling_cloud,무력화 독구름,Crippling Cloud,ROGUE,SKILL,UNCOMMON,2,2,"중독 4, 약화 2 (소멸)","중독 7, 약화 2 (소멸)","중독,약화,소멸",POISON_NOVA,CAST_CHANNEL,art_poison_nova,85,Y
+distraction,주의 분산,Distraction,ROGUE,SKILL,UNCOMMON,1,0,"무작위 스킬 1장 생성 (이번 턴 비용 0, 소멸)","무작위 스킬 1장 생성 (비용 0, 소멸)","생성,소멸",SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,75,Y
+escape_plan,탈출 계획,Escape Plan,ROGUE,SKILL,UNCOMMON,0,0,"드로우 1, 뽑은 카드가 스킬이면 방어도 +3","드로우 1, 스킬이면 방어도 +5",드로우,SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,80,Y
+expertise,전문 기술,Expertise,ROGUE,SKILL,UNCOMMON,1,1,손패가 6장이 될 때까지 드로우,손패가 7장이 될 때까지 드로우,드로우,BUFF,POWER_AWAKEN,art_trance,80,Y
+leg_sweep,다리 걸기,Leg Sweep,ROGUE,SKILL,UNCOMMON,2,2,"약화 2, 방어도 +11","약화 3, 방어도 +14",약화,INTIMIDATE_WAVE,SMOKE_EVADE,art_intimidate,85,Y
+reflex,반사 신경,Reflex,ROGUE,SKILL,UNCOMMON,0,0,"사용 불가, 버려질 때 드로우 2","사용 불가, 버려질 때 드로우 3",버리기시너지,BUFF,SMOKE_EVADE,art_trance,80,Y
+tactician,전술가,Tactician,ROGUE,SKILL,UNCOMMON,0,0,"사용 불가, 버려질 때 에너지 +1","사용 불가, 버려질 때 에너지 +2",버리기시너지,BUFF,POWER_AWAKEN,art_adrenaline,85,Y
+terror,공포,Terror,ROGUE,SKILL,UNCOMMON,1,0,적에게 취약 99 (소멸),"적에게 취약 99 (비용 0, 소멸)","취약,소멸",INTIMIDATE_WAVE,CAST_CHANNEL,art_intimidate,90,Y
+accuracy,정확성,Accuracy,ROGUE,POWER,UNCOMMON,1,1,그림자 베기 피해 +4,그림자 베기 피해 +6,단검시너지,TWIN_SLASH,POWER_AWAKEN,art_twin_strike,90,Y
+footwork,발놀림,Footwork,ROGUE,POWER,UNCOMMON,1,1,방어도 획득량 영구 +2,방어도 획득량 영구 +3,민첩,SMOKE_BOMB,POWER_AWAKEN,art_smoke_bomb,95,Y
+die_die_die,죽어라!,Die Die Die,ROGUE,ATTACK,RARE,1,1,피해 13 (소멸),피해 17 (소멸),소멸,WHIRLWIND,SPIN_STRIKE,art_whirlwind,115,Y
+glass_knife,유리 단검,Glass Knife,ROGUE,ATTACK,RARE,1,1,피해 8 × 2회 (사용마다 피해 -2),피해 12 × 2회 (사용마다 -2),연타,TWIN_SLASH,MULTI_DASH,art_twin_strike,120,Y
+grand_finale,대단원,Grand Finale,ROGUE,ATTACK,RARE,0,0,뽑을 더미가 0장일 때만 사용: 피해 50,뽑을 더미 0장일 때: 피해 60,"조건부,극딜",EXECUTE,SPIN_STRIKE,art_execute,130,Y
+unload,전탄 발사,Unload,ROGUE,ATTACK,RARE,1,1,"피해 14, 손패의 비공격 카드 전부 버리기","피해 18, 비공격 카드 전부 버리기",버리기,PIERCE,MULTI_DASH,art_pommel,115,Y
+alchemize,연금술,Alchemize,ROGUE,SKILL,RARE,1,0,전투 중 HP +8 회복 및 힘 +1 (소멸),"HP +10 회복 및 힘 +1 (비용 0, 소멸)","회복,소멸",HEAL,CAST_CHANNEL,art_poison,120,Y
+bullet_time,불릿 타임,Bullet Time,ROGUE,SKILL,RARE,3,2,"이번 턴 드로우 불가, 손패 모든 카드 비용 0",손패 모든 카드 비용 0 (비용 2),비용0,BUFF,POWER_AWAKEN,art_adrenaline,130,Y
+burst,폭발 연쇄,Burst,ROGUE,SKILL,RARE,1,1,이번 턴 다음 스킬 카드 1장 2회 발동,다음 스킬 카드 2장 2회 발동,이중발동,BUFF,POWER_AWAKEN,art_adrenaline,125,Y
+corpse_explosion,시체 폭발,Corpse Explosion,ROGUE,SKILL,RARE,2,2,"적에게 중독 6, 중독 피해 1.5배 증폭","적에게 중독 9, 중독 피해 1.5배",중독,POISON_NOVA,CAST_CHANNEL,art_poison_nova,130,Y
+doppelganger,도플갱어,Doppelganger,ROGUE,SKILL,RARE,2,2,"다음 턴 에너지 +2, 드로우 +2 (소멸)","다음 턴 에너지 +3, 드로우 +3 (소멸)","에너지,드로우",SMOKE_BOMB,SMOKE_EVADE,art_smoke_bomb,120,Y
+malaise,권태,Malaise,ROGUE,SKILL,RARE,2,2,"적 힘 -3, 약화 3 (소멸)","적 힘 -4, 약화 4 (소멸)","힘감소,약화",INTIMIDATE_WAVE,CAST_CHANNEL,art_intimidate,125,Y
+nightmare,악몽,Nightmare,ROGUE,SKILL,RARE,3,2,"손패 1장 선택, 다음 턴 복사본 3장 추가 (소멸)","다음 턴 복사본 3장 (비용 2, 소멸)","복사,소멸",DEBUFF,CAST_CHANNEL,art_poison_nova,130,Y
+phantasmal_killer,환영 살인마,Phantasmal Killer,ROGUE,SKILL,RARE,1,0,다음 턴 모든 공격 피해 2배,다음 턴 공격 피해 2배 (비용 0),피해2배,EXECUTE,SMOKE_EVADE,art_execute,130,Y
+storm_of_steel,강철 폭풍,Storm of Steel,ROGUE,SKILL,RARE,1,1,모든 손패 버리고 장당 그림자 베기 1장 추가,장당 강화된 그림자 베기+ 추가,"버리기,단검생성",TWIN_SLASH,SPIN_STRIKE,art_twin_strike,120,Y
+a_thousand_cuts,천 개의 칼날,A Thousand Cuts,ROGUE,POWER,RARE,2,2,카드를 사용할 때마다 적에게 피해 1,카드를 사용할 때마다 피해 2,콤보,TWIN_SLASH,POWER_AWAKEN,art_twin_strike,125,Y
+after_image,잔영,After Image,ROGUE,POWER,RARE,1,1,카드를 사용할 때마다 방어도 +1,"선천성, 카드 사용마다 방어도 +1",방어시너지,SMOKE_BOMB,POWER_AWAKEN,art_smoke_bomb,130,Y
+envenom,독 부여,Envenom,ROGUE,POWER,RARE,2,1,공격으로 HP 피해를 입힐 때마다 중독 1 부여,공격 HP 피해마다 중독 1 (비용 1),중독시너지,POISON_NOVA,POWER_AWAKEN,art_poison_nova,125,Y
+tools_of_the_trade,도적의 연장,Tools of the Trade,ROGUE,POWER,RARE,1,0,"턴 시작 시 드로우 1, 손패 1장 버리기",턴 시작 드로우 1·버리기 1 (비용 0),버리기시너지,BUFF,POWER_AWAKEN,art_trance,115,Y
+wraith_form,망령의 형상,Wraith Form,ROGUE,POWER,RARE,3,3,"2턴 동안 받는 피해 1로 고정, 매 턴 민첩 -1",3턴 동안 받는 피해 1로 고정,무적,SMOKE_BOMB,POWER_AWAKEN,art_smoke_bomb,140,Y

@@ -1,0 +1,13 @@
+﻿card_id,name_ko,name_en,affiliation,type,rarity,cost,upgraded_cost,base_effect,upgraded_effect,keywords,vfx_style,anim_motion,art_sprite_key,shop_price,implemented
+curse_injury,부상,Injury,CURSE,CURSE,CURSE,-1,-1,사용 불가 (덱 순환 방해),강화 불가,사용불가,DEBUFF,CAST_CHANNEL,art_reaper,0,Y
+curse_regret,후회,Regret,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 턴 종료 시 손패 카드 수만큼 HP 손실",강화 불가,사용불가,DEBUFF,CAST_CHANNEL,art_intimidate,0,Y
+curse_pain,고통,Pain,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 손패에 있는 동안 다른 카드 사용 시 HP -1",강화 불가,사용불가,VAMPIRE_DRAIN,CAST_CHANNEL,art_reaper,0,Y
+curse_shame,수치심,Shame,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 턴 종료 시 자신 방어력 약화(취약 1)",강화 불가,사용불가,DEBUFF,CAST_CHANNEL,art_smoke_bomb,0,Y
+curse_doubt,의심,Doubt,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 턴 종료 시 자신 약화 1",강화 불가,사용불가,DEBUFF,CAST_CHANNEL,art_smoke_bomb,0,Y
+curse_decay,부패,Decay,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 턴 종료 시 HP -2",강화 불가,사용불가,POISON_NOVA,CAST_CHANNEL,art_poison_nova,0,Y
+curse_clumsy,서투름,Clumsy,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 휘발성",강화 불가,휘발성,DEBUFF,CAST_CHANNEL,art_trance,0,Y
+curse_writhe,몸부림,Writhe,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 선천성 (항상 첫 손패 등장)",강화 불가,선천성,DEBUFF,CAST_CHANNEL,art_intimidate,0,Y
+curse_parasite,기생충,Parasite,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 덱에서 제거 시 최대 HP -3",강화 불가,제거페널티,POISON_NOVA,CAST_CHANNEL,art_poison,0,Y
+curse_normality,평범함,Normality,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 손패에 있으면 이번 턴 최대 3장만 사용 가능",강화 불가,사용제한,DEBUFF,CAST_CHANNEL,art_iron_wall,0,Y
+curse_greed_chain,탐욕의 사슬,Greed Chain,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 전투 종료 시 골드 -10",강화 불가,골드감소,DEBUFF,CAST_CHANNEL,art_demon_form,0,Y
+curse_ascender_bane,첨탑의 낙인,Spire's Bane,CURSE,CURSE,CURSE,-1,-1,"사용 불가, 휘발성, 제거 불가",강화 불가,"제거불가,휘발성",DEMON_AURA,CAST_CHANNEL,art_demon_form,0,Y

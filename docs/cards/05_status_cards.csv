@@ -1,0 +1,9 @@
+﻿card_id,name_ko,name_en,affiliation,type,rarity,cost,upgraded_cost,base_effect,upgraded_effect,keywords,vfx_style,anim_motion,art_sprite_key,shop_price,implemented
+status_burn,화상,Burn,STATUS,STATUS,SPECIAL,-1,-1,"사용 불가, 턴 종료 시 손패에 있으면 HP -2",턴 종료 시 HP -4,사용불가,DEBUFF,CAST_CHANNEL,art_inflame,0,Y
+status_dazed,어지러움,Dazed,STATUS,STATUS,SPECIAL,-1,-1,"사용 불가, 휘발성 (턴 종료 시 소멸)",동일,"사용불가,휘발성",DEBUFF,CAST_CHANNEL,art_trance,0,Y
+status_wound,상처,Wound,STATUS,STATUS,SPECIAL,-1,-1,사용 불가 (손패 슬롯 점유),동일,사용불가,DEBUFF,CAST_CHANNEL,art_reaper,0,Y
+status_slimed,점액,Slimed,STATUS,STATUS,SPECIAL,1,1,비용 1을 소모해 소멸,동일,소멸,POISON_NOVA,CAST_CHANNEL,art_poison,0,Y
+status_void,공허,Void,STATUS,STATUS,SPECIAL,-1,-1,"사용 불가, 휘발성, 뽑을 때 에너지 -1",동일,"휘발성,에너지감소",DEBUFF,CAST_CHANNEL,art_smoke_bomb,0,Y
+status_frostbite,동상,Frostbite,STATUS,STATUS,SPECIAL,1,1,손패에 있으면 이번 턴 방어도 획득 -2 (비용 1 소멸),동일,소멸,FROST_ARMOR,CAST_CHANNEL,art_frost_armor,0,Y
+status_static,과전류,Static Shock,STATUS,STATUS,SPECIAL,-1,-1,"사용 불가, 휘발성, 턴 종료 시 피해 3",동일,휘발성,LIGHTNING,CAST_CHANNEL,art_lightning,0,Y
+status_hex,침묵의 인장,Silence Seal,STATUS,STATUS,SPECIAL,2,2,비용 2를 소모해 소멸,동일,소멸,DEBUFF,CAST_CHANNEL,art_intimidate,0,Y

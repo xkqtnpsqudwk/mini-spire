@@ -1,0 +1,76 @@
+﻿card_id,name_ko,name_en,affiliation,type,rarity,cost,upgraded_cost,base_effect,upgraded_effect,keywords,vfx_style,anim_motion,art_sprite_key,shop_price,implemented
+strike,타격,Strike,KNIGHT,ATTACK,BASIC,1,1,피해 6,피해 9,,SLASH,LUNGE_SLASH,art_strike,45,Y
+defend,수비,Defend,KNIGHT,SKILL,BASIC,1,1,방어도 +5,방어도 +8,,SHIELD,FORTIFY_STANCE,art_defend,45,Y
+bash,강타,Bash,KNIGHT,ATTACK,BASIC,2,2,"피해 8, 취약 2","피해 10, 취약 3",취약,HEAVY_SMASH,HEAVY_SLAM,art_bash,75,Y
+body_slam,방패 강타,Body Slam,KNIGHT,ATTACK,COMMON,1,0,현재 방어도만큼 피해,현재 방어도만큼 피해 (비용 0),방어도비례,SHIELD_BASH,HEAVY_SLAM,art_body_slam,60,Y
+pommel_strike,약점 찌르기,Pommel Strike,KNIGHT,ATTACK,COMMON,1,1,"피해 7, 드로우 1","피해 9, 드로우 2",드로우,PIERCE,LUNGE_SLASH,art_pommel,65,Y
+iron_wave_k,강철 파동,Iron Wave,KNIGHT,ATTACK,COMMON,1,1,"피해 5, 방어도 +5","피해 7, 방어도 +7",,SHIELD_BASH,LUNGE_SLASH,art_iron_wall,55,Y
+anger,분노,Anger,KNIGHT,ATTACK,COMMON,0,0,"피해 6, 이 카드의 복사본을 버린 더미에 추가","피해 8, 복사본 추가",복사,SLASH,LUNGE_SLASH,art_strike,50,Y
+cleave,가르기,Cleave,KNIGHT,ATTACK,COMMON,1,1,피해 8 (방어도 관통 2),피해 11 (방어도 관통 3),관통,WHIRLWIND,SPIN_STRIKE,art_whirlwind,55,Y
+clothesline,후려치기,Clothesline,KNIGHT,ATTACK,COMMON,2,2,"피해 12, 약화 2","피해 14, 약화 3",약화,HEAVY_SMASH,HEAVY_SLAM,art_bash,65,Y
+headbutt,박치기,Headbutt,KNIGHT,ATTACK,COMMON,1,1,"피해 9, 버린 더미 카드 1장을 뽑을 더미 맨 위로","피해 12, 버린 더미 카드 1장 위로",덱조작,HEAVY_SMASH,LUNGE_SLASH,art_bash,55,Y
+heavy_blade,무거운 검,Heavy Blade,KNIGHT,ATTACK,COMMON,2,2,피해 14 (힘 효과 3배 적용),피해 14 (힘 효과 5배 적용),힘배수,EXECUTE,HEAVY_SLAM,art_execute,65,Y
+perfected_strike,완벽한 타격,Perfected Strike,KNIGHT,ATTACK,COMMON,2,2,피해 6 + 덱의 타격 카드당 +2,피해 6 + 덱의 타격 카드당 +3,시너지,HEAVY_SMASH,HEAVY_SLAM,art_strike,60,Y
+sword_boomerang,검 부메랑,Sword Boomerang,KNIGHT,ATTACK,COMMON,1,1,피해 3 × 3회,피해 3 × 4회,연타,TWIN_SLASH,MULTI_DASH,art_twin_strike,60,Y
+thunderclap,천둥 강타,Thunderclap,KNIGHT,ATTACK,COMMON,1,1,"피해 4, 취약 1","피해 7, 취약 2",취약,LIGHTNING,HEAVY_SLAM,art_lightning,55,Y
+wild_strike,거친 일격,Wild Strike,KNIGHT,ATTACK,COMMON,1,1,"피해 12, 뽑을 더미에 상처 1장 추가","피해 17, 상처 1장 추가",상태이상추가,SLASH,HEAVY_SLAM,art_strike,55,Y
+armaments,무장,Armaments,KNIGHT,SKILL,COMMON,1,1,"방어도 +5, 손패 카드 1장 전투 중 강화","방어도 +5, 모든 손패 전투 중 강화",강화,SHIELD,FORTIFY_STANCE,art_defend,60,Y
+flex,근육 단련,Flex,KNIGHT,SKILL,COMMON,0,0,이번 턴 힘 +2,이번 턴 힘 +4,임시힘,BUFF,POWER_AWAKEN,art_inflame,50,Y
+havoc,파괴,Havoc,KNIGHT,SKILL,COMMON,1,0,뽑을 더미 맨 위 카드를 무료 실행 후 소멸,뽑을 더미 맨 위 카드 실행 후 소멸 (비용 0),소멸,HEAVY_SMASH,CAST_CHANNEL,art_bash,55,Y
+shrug_it_off,어깨 으쓱,Shrug It Off,KNIGHT,SKILL,COMMON,1,1,"방어도 +8, 드로우 1","방어도 +11, 드로우 1",드로우,SHIELD,FORTIFY_STANCE,art_defend,60,Y
+true_grit,진정한 용기,True Grit,KNIGHT,SKILL,COMMON,1,1,"방어도 +7, 무작위 손패 1장 소멸","방어도 +9, 선택한 손패 1장 소멸",소멸,IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,55,Y
+warcry,전쟁의 함성,Warcry,KNIGHT,SKILL,COMMON,0,0,"드로우 1, 손패 1장을 뽑을 더미 위로 (소멸)","드로우 2, 손패 1장을 위로 (소멸)","소멸,드로우",INTIMIDATE_WAVE,POWER_AWAKEN,art_intimidate,50,Y
+clash,격돌,Clash,KNIGHT,ATTACK,COMMON,0,0,손패가 모두 공격 카드일 때만 사용: 피해 14,손패가 모두 공격 카드일 때: 피해 18,조건부,EXECUTE,LUNGE_SLASH,art_execute,55,Y
+twin_cleave,연속 베기,Twin Cleave,KNIGHT,ATTACK,COMMON,1,1,피해 5 × 2회,피해 7 × 2회,연타,TWIN_SLASH,MULTI_DASH,art_twin_strike,60,Y
+shield_brace,방패 자세,Shield Brace,KNIGHT,SKILL,COMMON,1,1,"방어도 +6, 다음 턴 방어도 +3","방어도 +8, 다음 턴 방어도 +5",지속방어,SHIELD,FORTIFY_STANCE,art_defend,55,Y
+pommel_bash,자루 치기,Pommel Bash,KNIGHT,ATTACK,COMMON,1,1,"피해 6, 약화 1","피해 9, 약화 2",약화,PIERCE,LUNGE_SLASH,art_pommel,55,Y
+battle_shout,전투의 외침,Battle Shout,KNIGHT,SKILL,COMMON,1,1,"적 약화 1, 힘 +1 (이번 턴)","적 약화 2, 힘 +2 (이번 턴)","약화,임시힘",INTIMIDATE_WAVE,POWER_AWAKEN,art_intimidate,55,Y
+steel_thrust,강철 찌르기,Steel Thrust,KNIGHT,ATTACK,COMMON,1,1,"피해 8, 방어도 +2","피해 11, 방어도 +4",,PIERCE,LUNGE_SLASH,art_pommel,55,Y
+whirlwind,회오리 베기,Whirlwind,KNIGHT,ATTACK,UNCOMMON,2,2,피해 5 × 3회,피해 7 × 3회,연타,WHIRLWIND,SPIN_STRIKE,art_whirlwind,85,Y
+execute,처형,Execute,KNIGHT,ATTACK,UNCOMMON,2,2,피해 12 (적 HP 50%↓ 2배),피해 16 (적 HP 50%↓ 2배),처형,EXECUTE,HEAVY_SLAM,art_execute,95,Y
+blood_for_blood,피에는 피,Blood for Blood,KNIGHT,ATTACK,UNCOMMON,4,3,피해 18 (전투 중 HP 손실마다 비용 -1),피해 22 (HP 손실마다 비용 -1),자해시너지,VAMPIRE_DRAIN,HEAVY_SLAM,art_reaper,85,Y
+carnage,대학살,Carnage,KNIGHT,ATTACK,UNCOMMON,2,2,"휘발성, 피해 20","휘발성, 피해 28",휘발성,EXECUTE,HEAVY_SLAM,art_execute,85,Y
+dropkick,드롭킥,Dropkick,KNIGHT,ATTACK,UNCOMMON,1,1,"피해 5, 적이 취약이면 에너지 +1·드로우 1","피해 8, 적이 취약이면 에너지 +1·드로우 1",취약시너지,PIERCE,LUNGE_SLASH,art_pommel,80,Y
+hemokinesis,혈기 폭발,Hemokinesis,KNIGHT,ATTACK,UNCOMMON,1,1,"HP 2 소모, 피해 15","HP 2 소모, 피해 20",자해,VAMPIRE_DRAIN,DRAIN_PULSE,art_reaper,80,Y
+pummel,난타,Pummel,KNIGHT,ATTACK,UNCOMMON,1,1,피해 2 × 4회 (소멸),피해 2 × 5회 (소멸),"연타,소멸",TWIN_SLASH,MULTI_DASH,art_twin_strike,80,Y
+rampage,광란,Rampage,KNIGHT,ATTACK,UNCOMMON,1,1,"피해 8, 사용할 때마다 이번 전투 피해 +5","피해 8, 사용할 때마다 피해 +8",성장,HEAVY_SMASH,HEAVY_SLAM,art_bash,85,Y
+reckless_charge,무모한 돌격,Reckless Charge,KNIGHT,ATTACK,UNCOMMON,0,0,"피해 7, 뽑을 더미에 어지러움 1장 추가","피해 10, 어지러움 1장 추가",상태이상추가,SLASH,LUNGE_SLASH,art_strike,75,Y
+searing_blow,작열 타격,Searing Blow,KNIGHT,ATTACK,UNCOMMON,2,2,피해 12 (무한 강화 가능),피해 16+ (강화할수록 기하급수 증가),무한강화,METEOR,HEAVY_SLAM,art_meteor,85,Y
+sever_soul,영혼 절단,Sever Soul,KNIGHT,ATTACK,UNCOMMON,2,2,"손패의 비공격 카드 전부 소멸, 피해 16","비공격 카드 전부 소멸, 피해 22",소멸,EXECUTE,HEAVY_SLAM,art_execute,85,Y
+uppercut,어퍼컷,Uppercut,KNIGHT,ATTACK,UNCOMMON,2,2,"피해 13, 약화 1, 취약 1","피해 13, 약화 2, 취약 2","약화,취약",HEAVY_SMASH,HEAVY_SLAM,art_bash,85,Y
+bloodletting,사혈,Bloodletting,KNIGHT,SKILL,UNCOMMON,0,0,"HP 3 소모, 에너지 +2","HP 3 소모, 에너지 +3","자해,에너지",VAMPIRE_DRAIN,DRAIN_PULSE,art_reaper,75,Y
+burning_pact,불타는 서약,Burning Pact,KNIGHT,SKILL,UNCOMMON,1,1,"손패 1장 소멸, 드로우 2","손패 1장 소멸, 드로우 3","소멸,드로우",DEMON_AURA,CAST_CHANNEL,art_demon_form,80,Y
+disarm,무장 해제,Disarm,KNIGHT,SKILL,UNCOMMON,1,1,적 힘 -2 (소멸),적 힘 -3 (소멸),"소멸,힘감소",INTIMIDATE_WAVE,CAST_CHANNEL,art_intimidate,85,Y
+dual_wield,이도류,Dual Wield,KNIGHT,SKILL,UNCOMMON,1,1,손패의 공격/파워 카드 1장을 복사해 손패에 추가,복사본 2장 손패에 추가,복사,BUFF,POWER_AWAKEN,art_twin_strike,80,Y
+entrench,참호 구축,Entrench,KNIGHT,SKILL,UNCOMMON,2,1,현재 방어도 2배,현재 방어도 2배 (비용 1),방어도배수,IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,85,Y
+flame_barrier,화염 장벽,Flame Barrier,KNIGHT,SKILL,UNCOMMON,2,2,"방어도 +12, 이번 턴 피격 시 4 반사","방어도 +16, 이번 턴 피격 시 6 반사",반사,FROST_ARMOR,FORTIFY_STANCE,art_frost_armor,85,Y
+ghostly_armor,유령 갑옷,Ghostly Armor,KNIGHT,SKILL,UNCOMMON,1,1,"휘발성, 방어도 +10","휘발성, 방어도 +13",휘발성,SHIELD,FORTIFY_STANCE,art_iron_wall,75,Y
+infernal_blade,지옥의 검날,Infernal Blade,KNIGHT,SKILL,UNCOMMON,1,0,"무작위 공격 카드 1장 생성 (이번 턴 비용 0, 소멸)","무작위 공격 카드 1장 생성 (비용 0, 소멸)","생성,소멸",DEMON_AURA,CAST_CHANNEL,art_demon_form,75,Y
+power_through,돌파,Power Through,KNIGHT,SKILL,UNCOMMON,1,1,"방어도 +15, 손패에 상처 2장 추가","방어도 +20, 손패에 상처 2장 추가",상태이상추가,IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,80,Y
+rage,격노,Rage,KNIGHT,SKILL,UNCOMMON,0,0,이번 턴 공격 카드 사용마다 방어도 +3,이번 턴 공격 카드 사용마다 방어도 +5,공격시방어,BUFF,POWER_AWAKEN,art_inflame,80,Y
+second_wind,재기,Second Wind,KNIGHT,SKILL,UNCOMMON,1,1,"손패의 비공격 카드 전부 소멸, 장당 방어도 +5",장당 방어도 +7,소멸,IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,85,Y
+seeing_red,분노 폭발,Seeing Red,KNIGHT,SKILL,UNCOMMON,1,0,에너지 +2 (소멸),"에너지 +2 (비용 0, 소멸)","에너지,소멸",BUFF,POWER_AWAKEN,art_adrenaline,80,Y
+sentinel,파수꾼,Sentinel,KNIGHT,SKILL,UNCOMMON,1,1,"방어도 +5, 이 카드가 소멸하면 에너지 +2","방어도 +8, 소멸 시 에너지 +3",소멸시너지,SHIELD,FORTIFY_STANCE,art_defend,80,Y
+shockwave,충격파,Shockwave,KNIGHT,SKILL,UNCOMMON,2,2,"약화 3, 취약 3 (소멸)","약화 5, 취약 5 (소멸)","약화,취약,소멸",INTIMIDATE_WAVE,HEAVY_SLAM,art_intimidate,85,Y
+spot_weakness,약점 간파,Spot Weakness,KNIGHT,SKILL,UNCOMMON,1,1,적이 공격 의도라면 힘 +3,적이 공격 의도라면 힘 +4,힘,BUFF,POWER_AWAKEN,art_inflame,80,Y
+combust,연소,Combust,KNIGHT,POWER,UNCOMMON,1,1,"턴 종료 시 HP 1 소모, 적에게 피해 5","턴 종료 시 HP 1 소모, 피해 7","자해,지속딜",DEMON_AURA,POWER_AWAKEN,art_demon_form,85,Y
+dark_embrace,어둠의 포옹,Dark Embrace,KNIGHT,POWER,UNCOMMON,2,1,카드가 소멸할 때마다 드로우 1,카드가 소멸할 때마다 드로우 1 (비용 1),소멸시너지,DEMON_AURA,POWER_AWAKEN,art_demon_form,90,Y
+feel_no_pain,고통 망각,Feel No Pain,KNIGHT,POWER,UNCOMMON,1,1,카드가 소멸할 때마다 방어도 +3,카드가 소멸할 때마다 방어도 +4,소멸시너지,IRON_FORTRESS,POWER_AWAKEN,art_iron_wall,90,Y
+reaper,흡혈 베기,Reaper,KNIGHT,ATTACK,RARE,2,2,"피해 8, 입힌 HP 피해의 절반 회복","피해 11, 입힌 HP 피해의 절반 회복",흡혈,VAMPIRE_DRAIN,DRAIN_PULSE,art_reaper,110,Y
+demon_form,악마의 형상,Demon Form,KNIGHT,POWER,RARE,2,2,"전투 중 힘 +3, 가시 +2","전투 중 힘 +4, 가시 +3","힘,가시",DEMON_AURA,POWER_AWAKEN,art_demon_form,110,Y
+bludgeon,몽둥이질,Bludgeon,KNIGHT,ATTACK,RARE,3,3,피해 32,피해 42,극딜,METEOR,HEAVY_SLAM,art_bash,125,Y
+feed,포식,Feed,KNIGHT,ATTACK,RARE,1,1,"피해 10, 처치 시 최대 HP +3 영구 증가 (소멸)","피해 12, 처치 시 최대 HP +4 (소멸)","최대HP증가,소멸",VAMPIRE_DRAIN,DRAIN_PULSE,art_reaper,120,Y
+fiend_fire,악마의 불길,Fiend Fire,KNIGHT,ATTACK,RARE,2,2,"모든 손패 소멸, 장당 피해 7 (소멸)","모든 손패 소멸, 장당 피해 10 (소멸)","소멸,폭딜",METEOR,METEOR_DROP,art_meteor,125,Y
+immolate,분신 화염,Immolate,KNIGHT,ATTACK,RARE,2,2,"피해 21, 버린 더미에 화상 1장 추가","피해 28, 화상 1장 추가",상태이상추가,METEOR,HEAVY_SLAM,art_meteor,120,Y
+double_tap,이중 타격,Double Tap,KNIGHT,SKILL,RARE,1,1,이번 턴 다음 공격 카드 1장 2회 발동,다음 공격 카드 2장 2회 발동,이중발동,TWIN_SLASH,POWER_AWAKEN,art_twin_strike,115,Y
+exhume,발굴,Exhume,KNIGHT,SKILL,RARE,1,0,소멸 더미의 카드 1장을 손패로 복구 (소멸),"소멸 더미 카드 1장 복구 (비용 0, 소멸)",소멸복구,BUFF,CAST_CHANNEL,art_trance,110,Y
+impervious,난공불락,Impervious,KNIGHT,SKILL,RARE,2,2,방어도 +30 (소멸),방어도 +40 (소멸),"소멸,극방어",IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,125,Y
+limit_break,한계 돌파,Limit Break,KNIGHT,SKILL,RARE,1,1,현재 힘 2배 (소멸),현재 힘 2배 (소멸 제거),힘배수,DEMON_AURA,POWER_AWAKEN,art_demon_form,125,Y
+offering,제물,Offering,KNIGHT,SKILL,RARE,0,0,"HP 6 소모, 에너지 +2, 드로우 3 (소멸)","HP 6 소모, 에너지 +2, 드로우 5 (소멸)","자해,에너지,드로우",VAMPIRE_DRAIN,POWER_AWAKEN,art_reaper,130,Y
+barricade,바리케이드,Barricade,KNIGHT,POWER,RARE,3,2,턴 시작 시 방어도가 사라지지 않음,방어도 유지 (비용 2),방어도유지,IRON_FORTRESS,POWER_AWAKEN,art_iron_wall,130,Y
+berserk,광전사,Berserk,KNIGHT,POWER,RARE,0,0,"자신 취약 2, 매 턴 시작 에너지 +1","자신 취약 1, 매 턴 시작 에너지 +1",에너지,DEMON_AURA,POWER_AWAKEN,art_demon_form,120,Y
+brutality,잔혹함,Brutality,KNIGHT,POWER,RARE,0,0,"턴 시작 HP 1 소모, 드로우 +1","선천성, 턴 시작 HP 1 소모, 드로우 +1","자해,드로우",VAMPIRE_DRAIN,POWER_AWAKEN,art_reaper,115,Y
+corruption,타락,Corruption,KNIGHT,POWER,RARE,3,2,"모든 스킬 카드 비용 0, 사용 시 소멸",모든 스킬 비용 0·소멸 (비용 2),소멸시너지,DEMON_AURA,POWER_AWAKEN,art_demon_form,135,Y
+juggernaut,저거너트,Juggernaut,KNIGHT,POWER,RARE,2,2,방어도를 얻을 때마다 적에게 피해 5,방어도를 얻을 때마다 피해 7,방어딜,SHIELD_BASH,POWER_AWAKEN,art_body_slam,125,Y
+rupture,파열,Rupture,KNIGHT,POWER,RARE,1,1,카드 효과로 HP를 잃을 때마다 힘 +1,카드 효과로 HP를 잃을 때마다 힘 +2,자해시너지,VAMPIRE_DRAIN,POWER_AWAKEN,art_reaper,115,Y
+evolve,진화,Evolve,KNIGHT,POWER,RARE,1,1,상태이상 카드를 뽑을 때마다 드로우 1,상태이상 카드를 뽑을 때마다 드로우 2,상태이상대응,BUFF,POWER_AWAKEN,art_trance,110,Y

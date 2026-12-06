@@ -1,0 +1,31 @@
+﻿card_id,name_ko,name_en,affiliation,type,rarity,cost,upgraded_cost,base_effect,upgraded_effect,keywords,vfx_style,anim_motion,art_sprite_key,shop_price,implemented
+iron_wall,철벽,Iron Wall,SHARED,SKILL,UNCOMMON,2,2,방어도 +12,방어도 +16,방어,IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,70,Y
+intimidate,위협,Intimidate,SHARED,SKILL,UNCOMMON,1,1,"약화 2, 방어도 +4","약화 3, 방어도 +6",약화,INTIMIDATE_WAVE,CAST_CHANNEL,art_intimidate,65,Y
+battle_trance,전술 호흡,Battle Trance,SHARED,SKILL,UNCOMMON,0,0,카드 2장 드로우,카드 3장 드로우,드로우,BUFF,POWER_AWAKEN,art_trance,75,Y
+adrenaline,아드레날린,Adrenaline,SHARED,SKILL,RARE,0,0,"에너지 +1, 드로우 1 (소멸)","에너지 +2, 드로우 1 (소멸)","에너지,소멸",HEAL,POWER_AWAKEN,art_adrenaline,95,Y
+inflame,전투 집중,Inflame,SHARED,POWER,UNCOMMON,1,1,전투 중 힘 +2,전투 중 힘 +3,힘,BUFF,POWER_AWAKEN,art_inflame,85,Y
+metallicize,금속화,Metallicize,SHARED,POWER,UNCOMMON,1,1,턴 종료 방어도 +3,턴 종료 방어도 +5,지속방어,IRON_FORTRESS,POWER_AWAKEN,art_metallicize,85,Y
+bandage_up,붕대 감기,Bandage Up,SHARED,SKILL,UNCOMMON,0,0,HP +4 회복 (소멸),HP +6 회복 (소멸),"회복,소멸",HEAL,FORTIFY_STANCE,art_defend,75,Y
+blind,실명,Blind,SHARED,SKILL,UNCOMMON,0,0,적 약화 2,적 약화 3,"0비용,약화",DEBUFF,CAST_CHANNEL,art_intimidate,65,Y
+dark_shackles,어둠의 족쇄,Dark Shackles,SHARED,SKILL,UNCOMMON,0,0,이번 턴 적 힘 -9 (소멸),이번 턴 적 힘 -15 (소멸),"힘감소,소멸",INTIMIDATE_WAVE,CAST_CHANNEL,art_intimidate,80,Y
+deep_breath,심호흡,Deep Breath,SHARED,SKILL,UNCOMMON,0,0,버린 더미를 뽑을 더미에 섞고 드로우 1,섞고 드로우 2,드로우,BUFF,POWER_AWAKEN,art_trance,65,Y
+discovery,발견,Discovery,SHARED,SKILL,UNCOMMON,1,1,"무작위 3장 중 1장 선택해 손패 추가 (비용 0, 소멸)",소멸 제거,생성,BUFF,CAST_CHANNEL,art_trance,75,Y
+dramatic_entrance,화려한 등장,Dramatic Entrance,SHARED,ATTACK,UNCOMMON,0,0,"선천성, 피해 8 (소멸)","선천성, 피해 12 (소멸)","선천성,소멸",SLASH,LUNGE_SLASH,art_strike,75,Y
+enlightenment,깨달음,Enlightenment,SHARED,SKILL,UNCOMMON,0,0,이번 턴 손패 모든 카드 비용 최대 1로 감소,전투 종료까지 손패 비용 최대 1로 감소,비용감소,BUFF,POWER_AWAKEN,art_adrenaline,85,Y
+finesse,섬세함,Finesse,SHARED,SKILL,UNCOMMON,0,0,"방어도 +2, 드로우 1","방어도 +4, 드로우 1","0비용,드로우",SHIELD,FORTIFY_STANCE,art_defend,75,Y
+flash_of_steel,강철의 섬광,Flash of Steel,SHARED,ATTACK,UNCOMMON,0,0,"피해 3, 드로우 1","피해 6, 드로우 1","0비용,드로우",PIERCE,LUNGE_SLASH,art_pommel,75,Y
+good_instincts,뛰어난 직감,Good Instincts,SHARED,SKILL,UNCOMMON,0,0,방어도 +6,방어도 +9,0비용,SHIELD,FORTIFY_STANCE,art_defend,65,Y
+impatience,조급함,Impatience,SHARED,SKILL,UNCOMMON,0,0,손패에 공격 카드가 없으면 드로우 2,손패에 공격 없으면 드로우 3,드로우,BUFF,CAST_CHANNEL,art_trance,70,Y
+jack_of_all_trades,만능 재주꾼,Jack of All Trades,SHARED,SKILL,UNCOMMON,0,0,무작위 공용 카드 1장 손패 추가 (소멸),무작위 공용 카드 2장 추가 (소멸),"생성,소멸",BUFF,CAST_CHANNEL,art_trance,70,Y
+madness,광기,Madness,SHARED,SKILL,UNCOMMON,1,0,손패 무작위 1장 전투 종료까지 비용 0 (소멸),비용 0 (소멸),"비용0,소멸",DEBUFF,CAST_CHANNEL,art_adrenaline,80,Y
+mind_blast,정신 폭발,Mind Blast,SHARED,ATTACK,UNCOMMON,2,1,"선천성, 뽑을 더미 카드 수만큼 피해","선천성, 뽑을 더미 수만큼 피해 (비용 1)",선천성,ARCANE_BOLT,CAST_CHANNEL,art_lightning,80,Y
+panacea,만병통치약,Panacea,SHARED,SKILL,UNCOMMON,0,0,디버프 면역 1회 (소멸),디버프 면역 2회 (소멸),"면역,소멸",HEAL,FORTIFY_STANCE,art_frost_armor,85,Y
+panic_button,비상 버튼,Panic Button,SHARED,SKILL,UNCOMMON,0,0,"방어도 +30, 2턴간 카드로 방어도 불가 (소멸)","방어도 +40, 2턴간 방어 불가 (소멸)","극방어,소멸",IRON_FORTRESS,FORTIFY_STANCE,art_iron_wall,90,Y
+purity,정화,Purity,SHARED,SKILL,UNCOMMON,0,0,손패 최대 3장 선택 소멸 (소멸),최대 5장 선택 소멸 (소멸),소멸,HEAL,CAST_CHANNEL,art_frost_armor,80,Y
+swift_strike,신속 일격,Swift Strike,SHARED,ATTACK,UNCOMMON,0,0,피해 7,피해 10,0비용,SLASH,LUNGE_SLASH,art_strike,65,Y
+trip,걸려 넘어지기,Trip,SHARED,SKILL,UNCOMMON,0,0,적 취약 2,적 취약 3,"0비용,취약",DEBUFF,CAST_CHANNEL,art_intimidate,70,Y
+apotheosis,신격화,Apotheosis,SHARED,SKILL,RARE,2,1,전투 중 모든 카드 강화 (소멸),"전투 중 모든 카드 강화 (비용 1, 소멸)",전체강화,BUFF,POWER_AWAKEN,art_demon_form,150,Y
+hand_of_greed,탐욕의 손길,Hand of Greed,SHARED,ATTACK,RARE,2,2,"피해 20, 처치 시 골드 +20","피해 25, 처치 시 골드 +25",골드획득,HEAVY_SMASH,HEAVY_SLAM,art_bash,130,Y
+master_of_strategy,전략의 대가,Master of Strategy,SHARED,SKILL,RARE,0,0,드로우 3 (소멸),드로우 4 (소멸),"드로우,소멸",BUFF,POWER_AWAKEN,art_trance,125,Y
+sadistic_nature,가학적 본성,Sadistic Nature,SHARED,POWER,RARE,0,0,적에게 디버프 부여마다 피해 5,디버프 부여마다 피해 7,디버프시너지,DEBUFF,POWER_AWAKEN,art_poison_nova,120,Y
+the_bomb,시한폭탄,The Bomb,SHARED,SKILL,RARE,2,2,3턴 후 적에게 피해 40,3턴 후 적에게 피해 50,지연폭딜,METEOR,METEOR_DROP,art_meteor,125,Y
