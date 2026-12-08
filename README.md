@@ -2,6 +2,11 @@
 
 **Mini Spire**는 *Slay the Spire*에서 영감을 받아 **Kotlin + Jetpack Compose**로 제작한 세로형 안드로이드 픽셀아트 로그라이크 덱빌딩 게임입니다.
 
+- **GitHub 저장소 (Public)**: https://github.com/xkqtnpsqudwk/mini-spire
+- **개발 보고서 (PDF)**: `MiniSpire_Final_Report.pdf` (`docs/REPORT.md`)
+- **시연 영상 (MP4)**: `MiniSpire_demo.mp4` (24초)
+- **AI 대화 발췌**: `docs/AI_DIALOG_EXCERPTS.md`
+
 ---
 
 ## 주요 특징

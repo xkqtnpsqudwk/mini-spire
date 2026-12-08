@@ -1,8 +1,9 @@
 # Mini Spire — 작업 진행 기록 (`DEVELOPMENT_LOG.md`)
 
 **프로젝트명**: Mini Spire (안드로이드 세로형 로그라이크 덱빌딩 게임)  
+**GitHub 저장소 (Public)**: https://github.com/xkqtnpsqudwk/mini-spire  
 **기술 스택**: Kotlin 2.2 · Jetpack Compose (Material 3) · Gradle (AGP 9.5) · Aseprite · JUnit 4  
-**최종 산출물**: `MiniSpire-release.apk` (`2.58 MB`, R8 최적화·서명 완료) · JUnit **52/52 통과**
+**최종 산출물**: `MiniSpire-release.apk` (`2.58 MB`, R8 최적화·서명 완료) · `MiniSpire_Final_Report.pdf` · `MiniSpire_demo.mp4` · JUnit **52/52 통과**
 
 ---
 

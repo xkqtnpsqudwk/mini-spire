@@ -5,7 +5,7 @@
 | **프로젝트명** | **Mini Spire** (`com.example.afinal`) |
 | **장르 / 플랫폼** | 세로형 로그라이크 덱빌딩 카드 게임 / Android (Min SDK 24, Target SDK 35) |
 | **기술 스택** | Kotlin, Jetpack Compose (Material 3), Kotlin Coroutines, Lifecycle `repeatOnLifecycle`, StateFlow, Aseprite 175종 픽셀 아트, OGG BGM / SFX |
-| **Git 저장소** | `https://github.com/xkqtnpsqudwk/mini-spire` |
+| **Git 저장소 (Public)** | `https://github.com/xkqtnpsqudwk/mini-spire` |
 | **제출물 구성** | 본 보고서(`MiniSpire_Final_Report.pdf`), 릴리즈 APK(`MiniSpire-release.apk`), 24초 시연 영상(`MiniSpire_demo.mp4`), AI 대화 발췌(`docs/AI_DIALOG_EXCERPTS.md`), Git 저장소 |
 
 ---
