@@ -13,3 +13,5 @@ local.properties
 Thumbs.db
 *.apk
 *.zip
+*.jks
+keystore.properties
