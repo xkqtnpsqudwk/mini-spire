@@ -3,7 +3,7 @@
 | 항목 | 내용 |
 | :--- | :--- |
 | **프로젝트명** | **Mini Spire** (`com.example.afinal`) |
-| **장르 / 플랫폼** | 세로형 로그라이크 덱빌딩 카드 게임 / Android (Min SDK 24, Target SDK 35) |
+| **장르 / 플랫폼** | 세로형 로그라이크 덱빌딩 카드 게임 / Android (Min SDK 27, Target SDK 37) |
 | **기술 스택** | Kotlin, Jetpack Compose (Material 3), Kotlin Coroutines, Lifecycle `repeatOnLifecycle`, StateFlow, Aseprite 175종 픽셀 아트, OGG BGM / SFX |
 | **Git 저장소 (Public)** | `https://github.com/xkqtnpsqudwk/mini-spire` |
 | **제출물 구성** | 본 보고서(`MiniSpire_Final_Report.pdf`), 릴리즈 APK(`MiniSpire-release.apk`), 24초 시연 영상(`MiniSpire_demo.mp4`), AI 대화 발췌(`docs/AI_DIALOG_EXCERPTS.md`), Git 저장소 |
@@ -50,7 +50,7 @@ MainActivity (MainActivity.kt:50)
      ├─ [Side-Effect] LaunchedEffect(targetTrack)         ── BGM 자동 전환 (MainActivity.kt:78)
      ├─ [Side-Effect] LaunchedEffect(latestEventId)       ── 전투 SFX 재생 (MainActivity.kt:85)
      ├─ [Side-Effect] LaunchedEffect(uiState.screen)      ── 승리/패배/보상 SFX (MainActivity.kt:111)
-     ├─ [System Hook] BackHandler                         ── 일시정지 토글 (MainActivity.kt:142)
+     ├─ [System Hook] BackHandler                         ── 일시정지 토글 (MainActivity.kt:145)
      └─ Surface -> Box(safeDrawingPadding)
          ├─ when (uiState.screen)                         ── 12개 화면 선언적 라우팅 (MainActivity.kt:167)
          │   ├─ TITLE            -> TitleScreen
@@ -63,7 +63,7 @@ MainActivity (MainActivity.kt:50)
          │   │   ├─ TopHudBar
          │   │   ├─ Battle Arena
          │   │   │   ├─ Turn Badge + Elapsed Timer Text   ── (BattleScreen.kt:141-160)
-         │   │   │   ├─ CombatantDisplay(PLAYER)          ── (GameComponents.kt:517)
+         │   │   │   ├─ CombatantDisplay(PLAYER)          ── (GameComponents.kt:520)
          │   │   │   │   ├─ [Coroutine] LaunchedEffect(VFX)── 공격/피격 Animatable (GameComponents.kt:539)
          │   │   │   │   └─ SpriteSheetPlayer             ── 프레임 루프 코루틴 (AssetRegistry.kt:325)
          │   │   │   └─ CombatantDisplay(ENEMY)
@@ -82,7 +82,7 @@ Mini Spire는 **단방향 데이터 흐름(UDF, Unidirectional Data Flow)**을 �
 [사용자 입력(카드 탭, 턴 종료, 일시정지)]
         │  콜백 호출 (onCardTapped, onEndTurn, onPauseClick)
         ▼
-GameViewModel (GameViewModel.kt:153)
+GameViewModel (GameViewModel.kt:149)
   ├─ 내부 가변 도메인 세션: GameSession (domain/engine/GameSession.kt)
   ├─ 상태 변환: publishSessionState() -> _uiState.value = GameUiState(...)
   └─ 영속 저장: RunSaveRepository / RunRecordRepository (SharedPreferences JSON)
@@ -97,7 +97,7 @@ BattleScreen / MapScreen / TopHudBar / CombatantDisplay / PauseMenuOverlay
 | 상태 이름 | 소유 위치 (`파일명:줄번호`) | 성격 | 해당 위치에 둔 설계 이유 |
 | :--- | :--- | :--- | :--- |
 | `uiState: StateFlow<GameUiState>` | `GameViewModel.kt:165-173` | 앱 전역 UI 스냅샷 | 화면 회전·프로세스 내 화면 전환에도 런 상태(HP, 덱, 맵, 전투, `isPaused`)를 일관되게 유지하고, 12개 화면이 단일 진실 공급원(SSOT)을 공유하도록 ViewModel에 배치함. |
-| `session: GameSession?` | `GameViewModel.kt:155` | 순수 Kotlin 도메인 엔진 | 전투 계산·카드 효과·드랍률·맵 생성 로직을 Android/Compose와 분리해 JVM 단위 테스트(52개 JUnit 테스트)를 에뮬레이터 없이 1초 내 실행하기 위함. |
+| `session: GameSession?` | `GameViewModel.kt:154` | 순수 Kotlin 도메인 엔진 | 전투 계산·카드 효과·드랍률·맵 생성 로직을 Android/Compose와 분리해 JVM 단위 테스트(52개 JUnit 테스트)를 에뮬레이터 없이 1초 내 실행하기 위함. |
 | `bgmVolume`, `sfxVolume`, `isBgmMuted`, `isSfxMuted` | `MainActivity.kt:67-70` | Activity 범위 오디오 설정 | `SoundManager`가 Activity 생명주기(`onPause`/`onResume`/`onDestroy`, `MainActivity.kt:415-429`)에 직접 묶여 있으며, 타이틀과 일시정지 메뉴 양쪽에서 동일 상태를 즉시 제어해야 하므로 루트 Composable에 호이스팅함. |
 | `elapsedSeconds` | `BattleScreen.kt:71` | 전투 화면 로컬 상태 | 특정 전투 방(`currentNodeId`)에 종속된 표시용 타이머로, ViewModel의 도메인 규칙에 영향을 주지 않음. `remember(uiState.currentNodeId)` 키를 사용해 방이 바뀌면 자동 초기화되고, `PauseMenuOverlay`가 덮여도 값이 유지됨. |
 | `viewingPile` / `inspectedRelic` / `inspectedPotionIndex` / `showDeckDialog` | `BattleScreen.kt:70`, `GameComponents.kt:98-100` | 일시적 모달 열림 상태 | 팝업·툴팁 열림 여부는 해당 컴포넌트 외부와 공유할 필요가 없는 순수 프레젠테이션 상태이므로 로컬 `remember`에 격리하여 불필요한 상위 Recomposition을 차단함. |
@@ -112,14 +112,14 @@ BattleScreen / MapScreen / TopHudBar / CombatantDisplay / PauseMenuOverlay
 
 Mini Spire에는 총 **6개의 코루틴 실행 지점**이 존재하며, 모두 Compose의 구조화된 동시성(`LaunchedEffect`) 안에서 실행됩니다. `GlobalScope`나 해제되지 않는 수동 `CoroutineScope`는 단 한 곳도 사용하지 않았습니다.
 
-| 번호 | 위치 (`파일명:줄번호`) | 실행 방식 & 키 | 역할 | 취소 시점 및 메커니즘 |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | `BattleScreen.kt:75-93` | `LaunchedEffect(currentNodeId, isPaused, lifecycleOwner)` + `repeatOnLifecycle(STARTED)` | 전투 경과 타이머 (`delay(1000L)` 루프) | ① `isPaused == true` 전환 시 키 변경으로 즉시 취소 ② 전투 화면 이탈 시 Composition 종료로 취소 ③ 앱 백그라운드(`ON_STOP`) 시 `repeatOnLifecycle`이 즉시 취소 |
-| 2 | `AssetRegistry.kt:356-382` | `LaunchedEffect(sheetKey, triggerKey, frameCount, loop, isPaused, lifecycleOwner)` + `repeatOnLifecycle(STARTED)` | 플레이어·적·에너지 오브·VFX 스프라이트 시트 프레임 루프 (`delay(frameDurationMs)`) | ① `isPaused == true` 시 키 변경으로 즉시 취소 ② 화면 이탈 시 Composition 종료로 취소 ③ 백그라운드(`ON_STOP`) 시 `repeatOnLifecycle`이 취소하여 GPU/CPU 낭비 차단 |
-| 3 | `GameComponents.kt:539-684` | `LaunchedEffect(latestEffect?.eventId)` | 공격 돌진·피격 흔들림·플로팅 데미지 팝업 `Animatable.animateTo` / `delay` 연출 | ① 연속 카드 사용으로 `eventId`가 갱신되면 이전 연출 즉시 취소 후 새 연출 시작 ② 전투 종료로 컴포저블 제거 시 자동 취소 |
-| 4 | `MainActivity.kt:78-81` | `LaunchedEffect(targetTrack)` | 화면/보스전 여부에 따른 BGM 트랙 전환 (`TITLE_MAP` / `BATTLE` / `BOSS`) | 트랙이 바뀔 때만 1회 실행 후 종료; Activity 종료 시 자동 취소 (`onPause`/`onResume`에서 `MediaPlayer` 별도 일시정지·재개) |
-| 5 | `MainActivity.kt:85-108` | `LaunchedEffect(latestEventId)` | 전투 효과(`CardVfxStyle`)에 매핑된 `SoundPool` SFX 재생 | `latestEventId` 변경 시 1회 실행 후 즉시 완료 |
-| 6 | `MainActivity.kt:111-118` | `LaunchedEffect(uiState.screen)` | `RESULT`(승리/패배 팡파레) 및 `REWARD`(코인 획득) 화면 진입 SFX | 화면 전환 시 1회 실행 후 즉시 완료 |
+| 코루틴 | 하는 일 | 시작 시점 | 끝나거나 취소되는 시점 | 코드 위치 |
+| :--- | :--- | :--- | :--- | :--- |
+| **전투 경과 타이머** (`LaunchedEffect` + `repeatOnLifecycle`) | 1초마다 `delay(1000L)`로 `elapsedSeconds`를 증가시켜 상단 경과 시간 표시 | 전투 화면 진입(`currentNodeId` 변경), 일시정지 해제, 앱 포그라운드 복귀(`ON_START`) | ① `isPaused == true` 전환 시 키 변경 취소 ② 전투 화면 이탈 시 Composition 종료 취소 ③ 앱 백그라운드(`ON_STOP`) 시 `repeatOnLifecycle` 취소 | `BattleScreen.kt:75-93` |
+| **스프라이트 시트 루프** (`LaunchedEffect` + `repeatOnLifecycle`) | `delay(frameDurationMs)` 간격으로 플레이어·적·에너지 오브·VFX 프레임 인덱스 갱신 | `SpriteSheetPlayer` 진입, `triggerKey` 갱신, 일시정지 해제, 앱 포그라운드 복귀(`ON_START`) | ① `isPaused == true` 시 즉시 취소 ② 일회성(`loop=false`) VFX 완료 시 종료 ③ 화면 이탈 또는 앱 백그라운드(`ON_STOP`) 시 취소 | `AssetRegistry.kt:356-382` |
+| **전투 타격·피격 VFX** (`LaunchedEffect`) | 공격 돌진·피격 흔들림·플로팅 데미지 팝업 `Animatable.animateTo` 및 `delay` 순차 연출 | 카드 사용·적 공격으로 `latestEffect?.eventId`가 갱신될 때 | ① 연출 완료 시 정상 종료 ② 연속 카드 사용으로 `eventId` 갱신 시 이전 코루틴 즉시 취소 ③ 전투 화면 이탈 시 자동 취소 | `GameComponents.kt:539-684` |
+| **BGM 트랙 전환** (`LaunchedEffect`) | 현재 화면 및 보스전 여부에 따라 `TITLE_MAP`/`BATTLE`/`BOSS` BGM 전환 | `targetTrack` 값이 바뀔 때 (타이틀·맵 ↔ 일반 전투 ↔ 보스전) | `soundManager.playBgm()` 호출 직후 완료; Activity 종료 시 취소 (`onPause`/`onResume`에서 별도 일시정지·재개) | `MainActivity.kt:78-81` |
+| **전투 SFX 재생** (`LaunchedEffect`) | `CardVfxStyle`에 매핑된 `SoundPool` 효과음 재생 | `latestEventId`가 변경될 때 | `soundManager.playSfx()` 1회 호출 후 즉시 종료 | `MainActivity.kt:85-108` |
+| **결과/보상 SFX** (`LaunchedEffect`) | 승리·패배 팡파레 및 보상 코인 획득 효과음 재생 | `uiState.screen`이 `RESULT` 또는 `REWARD`로 전환될 때 | `soundManager.playSfx()` 1회 호출 후 즉시 종료 | `MainActivity.kt:111-118` |
 
 ### 3.2 핵심 취소 설계: `isPaused` + `repeatOnLifecycle(Lifecycle.State.STARTED)`
 
@@ -349,4 +349,5 @@ Canvas(modifier = modifier) { val srcX = (currentFrameState.intValue % safeCount
 
 ### 솔직한 자기 점검
 - **잘한 점**: 275장 카드와 4막 보스, 175종 픽셀 아트, 3종 BGM·13종 SFX, 자동 저장, 52개 JUnit 테스트까지 "실제로 처음부터 끝까지 즐길 수 있는 완성된 게임"을 만들어냈습니다. 특히 보고서 작성 과정에서 추측에 의존하지 않고 `repeatOnLifecycle` 취소 Logcat과 `SpriteSheetPlayer` 리컴포지션 94.3% 절감을 에뮬레이터에서 직접 실측해 증명한 점이 가장 값진 경험이었습니다.
-- **아쉬운 점**: 개발 초반에 기능 구현에 집중하느라 Git 커밋을 잘게 나누지 못하고 초기 스냅샷이 크게 묶였던 점이 아쉽습니다. 이후 코루틴 타이머·스프라이트 취소·로그 계측·실험 증거 단계부터는 기능 단위로 커밋을 분리하며 형상 관리의 중요성을 체감했습니다. 또한 `BattleScreen`의 전투 연출은 단일 `latestEffect` 기반이라 다단 공격 카드의 타격감을 더 풍부하게 살리지 못한 점이 남아 있어 향후 `Flow` 기반 연출 큐로 개선해보고 싶습니다.
+- **아쉬운 점**: 개발 초반에 기능 구현에 집중하느라 Git 커밋을 잘게 나누지 못하고 초기 스냅샷이 크게 묶였던 점이 아쉽습니다. 이후 코루틴 타이머·스프라이트 취소·로그 계측·실험 증거 단계부터는 기능 단위로 커밋을 분리하며 형상 관리의 중요성을 체감했습니다.
+- **지금도 완전히 설명하기 어려운 부분**: 실험 2에서 `currentFrameState.intValue`를 `Canvas` 람다 안으로 옮겼을 때 Recomposition이 0회로 줄어드는 *결과*는 직접 실측해 이해했지만, Compose 런타임 내부의 `SnapshotStateObserver`가 Composition 스코프와 Draw 스코프의 읽기 추적 테이블을 분리해 `RenderNode`만 선택적으로 무효화하는 내부 구현 원리까지는 아직 완벽히 설명하기 어렵습니다. 또한 R8(`minifyReleaseWithR8`)이 `shrinkResources`와 함께 어떤 호출 그래프 기준으로 사용하지 않는 리소스를 제거하는지도 공식 문서 이상으로는 깊이 파악하지 못해 앞으로 더 공부해보고 싶습니다.
