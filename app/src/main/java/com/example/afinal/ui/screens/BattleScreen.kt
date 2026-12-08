@@ -1,5 +1,6 @@
 package com.example.afinal.ui.screens
 
+import android.util.Log
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -20,7 +21,9 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -31,8 +34,13 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.example.afinal.domain.card.Card
 import com.example.afinal.domain.card.CardType
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.delay
 import com.example.afinal.ui.assets.PixelButton
 import com.example.afinal.ui.assets.PixelImage
 import com.example.afinal.ui.assets.SpriteSheetPlayer
@@ -60,6 +68,29 @@ fun BattleScreen(
 ) {
     val battle = uiState.battle ?: return
     var viewingPile by remember { mutableStateOf<String?>(null) }
+    var elapsedSeconds by remember(uiState.currentNodeId) { mutableIntStateOf(0) }
+    val lifecycleOwner = LocalLifecycleOwner.current
+
+    // 전투 경과 타이머 코루틴: 일시정지(isPaused), 화면 이탈, 앱 백그라운드 전환(ON_STOP) 시 즉시 취소
+    LaunchedEffect(uiState.currentNodeId, uiState.isPaused, lifecycleOwner) {
+        if (uiState.isPaused) {
+            Log.d("MiniSpireCoroutine", "[BattleTimer] PAUSED at ${elapsedSeconds}s (node=${uiState.currentNodeId})")
+            return@LaunchedEffect
+        }
+        lifecycleOwner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            Log.d("MiniSpireCoroutine", "[BattleTimer] START (node=${uiState.currentNodeId}, elapsed=${elapsedSeconds}s)")
+            try {
+                while (true) {
+                    delay(1000L)
+                    elapsedSeconds += 1
+                    Log.d("MiniSpireCoroutine", "[BattleTimer] TICK ${elapsedSeconds}s")
+                }
+            } catch (e: CancellationException) {
+                Log.d("MiniSpireCoroutine", "[BattleTimer] CANCELLED at ${elapsedSeconds}s (reason=${e.message ?: "scope/lifecycle exit"})")
+                throw e
+            }
+        }
+    }
 
     Box(modifier = Modifier.fillMaxSize()) {
         PixelImage(
@@ -103,15 +134,31 @@ fun BattleScreen(
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Text(
-                        text = "턴 ${battle.turnNumber}",
-                        color = GoldAccent,
-                        fontSize = 13.sp,
-                        fontWeight = FontWeight.Bold,
-                        modifier = Modifier
-                            .background(StoneBg.copy(alpha = 0.8f), RoundedCornerShape(4.dp))
-                            .padding(horizontal = 8.dp, vertical = 3.dp)
-                    )
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = "턴 ${battle.turnNumber}",
+                            color = GoldAccent,
+                            fontSize = 13.sp,
+                            fontWeight = FontWeight.Bold,
+                            modifier = Modifier
+                                .background(StoneBg.copy(alpha = 0.8f), RoundedCornerShape(4.dp))
+                                .padding(horizontal = 8.dp, vertical = 3.dp)
+                        )
+                        val min = elapsedSeconds / 60
+                        val sec = elapsedSeconds % 60
+                        Text(
+                            text = "%02d:%02d".format(min, sec),
+                            color = if (uiState.isPaused) AttackCoral else TextLight,
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.Bold,
+                            modifier = Modifier
+                                .background(StoneBg.copy(alpha = 0.8f), RoundedCornerShape(4.dp))
+                                .padding(horizontal = 6.dp, vertical = 3.dp)
+                        )
+                    }
                     battle.enemy.gimmickBadgeText?.let { gimmick ->
                         Text(
                             text = gimmick,
