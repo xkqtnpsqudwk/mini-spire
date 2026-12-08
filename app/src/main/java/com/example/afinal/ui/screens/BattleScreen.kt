@@ -184,6 +184,7 @@ fun BattleScreen(
                         targetSide = CombatTarget.PLAYER,
                         latestEffect = battle.latestEffect,
                         intent = null,
+                        isPaused = uiState.isPaused,
                         spriteSize = 98.dp,
                         modifier = Modifier.weight(1f)
                     )
@@ -192,6 +193,7 @@ fun BattleScreen(
                         targetSide = CombatTarget.ENEMY,
                         latestEffect = battle.latestEffect,
                         intent = battle.enemyIntent,
+                        isPaused = uiState.isPaused,
                         spriteSize = 98.dp,
                         modifier = Modifier.weight(1f)
                     )
@@ -252,6 +254,7 @@ fun BattleScreen(
                             frameCount = 4,
                             frameDurationMs = 200L,
                             loop = true,
+                            isPaused = uiState.isPaused,
                             fallbackSpriteKey = "ui_energy_orb",
                             modifier = Modifier.fillMaxSize()
                         )

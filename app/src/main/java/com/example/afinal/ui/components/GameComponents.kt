@@ -520,6 +520,7 @@ fun CombatantDisplay(
     targetSide: CombatTarget,
     latestEffect: CombatEffectEvent? = null,
     intent: IntentUiModel? = null,
+    isPaused: Boolean = false,
     spriteSize: Dp = 96.dp,
     modifier: Modifier = Modifier
 ) {
@@ -735,6 +736,7 @@ fun CombatantDisplay(
                 frameCount = 4,
                 frameDurationMs = if (isPlayingAttackSheet) 85L else 190L,
                 loop = !isPlayingAttackSheet,
+                isPaused = isPaused,
                 triggerKey = if (isPlayingAttackSheet) latestEffect?.eventId ?: 0L else activeSheetKey,
                 fallbackSpriteKey = combatant.spriteKey,
                 modifier = Modifier

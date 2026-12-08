@@ -1,5 +1,6 @@
 package com.example.afinal.ui.assets
 
+import android.util.Log
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
@@ -35,9 +36,13 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.example.afinal.R
 import com.example.afinal.ui.theme.StoneBg
 import com.example.afinal.ui.theme.TextLight
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import java.util.concurrent.ConcurrentHashMap
 
@@ -322,6 +327,7 @@ fun SpriteSheetPlayer(
     frameCount: Int,
     frameDurationMs: Long = 160L,
     loop: Boolean = true,
+    isPaused: Boolean = false,
     triggerKey: Any = Unit,
     fallbackSpriteKey: String? = null,
     modifier: Modifier = Modifier,
@@ -345,20 +351,33 @@ fun SpriteSheetPlayer(
 
     val bitmap = AssetRegistry.cachedBitmap(resId)
     val currentFrameState = remember(sheetKey, triggerKey) { mutableIntStateOf(0) }
+    val lifecycleOwner = LocalLifecycleOwner.current
 
-    LaunchedEffect(sheetKey, triggerKey, frameCount, loop) {
-        currentFrameState.intValue = 0
-        if (loop) {
-            while (true) {
-                delay(frameDurationMs)
-                currentFrameState.intValue = (currentFrameState.intValue + 1) % frameCount.coerceAtLeast(1)
+    LaunchedEffect(sheetKey, triggerKey, frameCount, loop, isPaused, lifecycleOwner) {
+        if (isPaused) {
+            Log.d("MiniSpireCoroutine", "[SpriteSheet:$sheetKey] PAUSED at frame=${currentFrameState.intValue}")
+            return@LaunchedEffect
+        }
+        lifecycleOwner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            Log.d("MiniSpireCoroutine", "[SpriteSheet:$sheetKey] START (loop=$loop)")
+            try {
+                if (!loop) currentFrameState.intValue = 0
+                if (loop) {
+                    while (true) {
+                        delay(frameDurationMs)
+                        currentFrameState.intValue = (currentFrameState.intValue + 1) % frameCount.coerceAtLeast(1)
+                    }
+                } else {
+                    for (f in 0 until frameCount) {
+                        currentFrameState.intValue = f
+                        delay(frameDurationMs)
+                    }
+                    onFinished()
+                }
+            } catch (e: CancellationException) {
+                Log.d("MiniSpireCoroutine", "[SpriteSheet:$sheetKey] CANCELLED at frame=${currentFrameState.intValue}")
+                throw e
             }
-        } else {
-            for (f in 0 until frameCount) {
-                currentFrameState.intValue = f
-                delay(frameDurationMs)
-            }
-            onFinished()
         }
     }
 
