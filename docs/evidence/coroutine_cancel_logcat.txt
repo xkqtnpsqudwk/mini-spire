@@ -1,0 +1,31 @@
+﻿--------- beginning of main
+12-08 08:23:04.993 15028 15028 D MiniSpireCoroutine: [BgmSwitch] START track=BATTLE
+12-08 08:23:05.253 15028 15028 D MiniSpireCoroutine: [BattleTimer] START (node=a1_f1_c0, elapsed=0s)
+12-08 08:23:05.254 15028 15028 D MiniSpireCoroutine: [SpriteSheet:char_player_idle] START (loop=true)
+12-08 08:23:05.255 15028 15028 D MiniSpireCoroutine: [SpriteSheet:enemy_slime_idle] START (loop=true)
+12-08 08:23:05.258 15028 15028 D MiniSpireCoroutine: [SpriteSheet:ui_energy_orb_sheet] START (loop=true)
+12-08 08:23:06.258 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 1s
+12-08 08:23:07.264 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 2s
+12-08 08:23:08.269 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 3s
+12-08 08:23:09.273 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 4s
+12-08 08:23:10.357 15028 15028 D MiniSpireCoroutine: [SpriteSheet:char_player_idle] CANCELLED at frame=0
+12-08 08:23:10.359 15028 15028 D MiniSpireCoroutine: [SpriteSheet:enemy_slime_idle] CANCELLED at frame=0
+12-08 08:23:10.360 15028 15028 D MiniSpireCoroutine: [SpriteSheet:ui_energy_orb_sheet] CANCELLED at frame=3
+12-08 08:23:10.361 15028 15028 D MiniSpireCoroutine: [BattleTimer] CANCELLED at 4s (reason=StandaloneCoroutine was cancelled)
+12-08 08:23:10.363 15028 15028 D MiniSpireCoroutine: [BattleTimer] PAUSED at 4s (node=a1_f1_c0)
+12-08 08:23:10.364 15028 15028 D MiniSpireCoroutine: [SpriteSheet:char_player_idle] PAUSED at frame=0
+12-08 08:23:10.365 15028 15028 D MiniSpireCoroutine: [SpriteSheet:enemy_slime_idle] PAUSED at frame=0
+12-08 08:23:10.366 15028 15028 D MiniSpireCoroutine: [SpriteSheet:ui_energy_orb_sheet] PAUSED at frame=3
+12-08 08:24:12.033 15028 15028 D MiniSpireCoroutine: [BattleTimer] START (node=a1_f1_c0, elapsed=4s)
+12-08 08:24:12.035 15028 15028 D MiniSpireCoroutine: [SpriteSheet:char_player_idle] START (loop=true)
+12-08 08:24:12.036 15028 15028 D MiniSpireCoroutine: [SpriteSheet:enemy_slime_idle] START (loop=true)
+12-08 08:24:12.039 15028 15028 D MiniSpireCoroutine: [SpriteSheet:ui_energy_orb_sheet] START (loop=true)
+12-08 08:24:13.038 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 5s
+12-08 08:24:14.043 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 6s
+12-08 08:24:15.049 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 7s
+12-08 08:24:16.052 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 8s
+12-08 08:24:17.063 15028 15028 D MiniSpireCoroutine: [BattleTimer] TICK 9s
+12-08 08:24:18.043 15028 15028 D MiniSpireCoroutine: [SpriteSheet:ui_energy_orb_sheet] CANCELLED at frame=3
+12-08 08:24:18.052 15028 15028 D MiniSpireCoroutine: [SpriteSheet:enemy_slime_idle] CANCELLED at frame=1
+12-08 08:24:18.053 15028 15028 D MiniSpireCoroutine: [SpriteSheet:char_player_idle] CANCELLED at frame=1
+12-08 08:24:18.061 15028 15028 D MiniSpireCoroutine: [BattleTimer] CANCELLED at 9s (reason=StandaloneCoroutine was cancelled)

@@ -1,0 +1,13 @@
+﻿--------- beginning of main
+12-08 08:28:45.712 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] START (node=a1_f1_c0, elapsed=0s)
+12-08 08:28:46.725 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 1s (isPaused=false)
+12-08 08:28:47.731 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 2s (isPaused=false)
+12-08 08:28:48.738 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 3s (isPaused=false)
+12-08 08:28:49.765 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 4s (isPaused=false)
+12-08 08:28:50.774 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 5s (isPaused=false)
+12-08 08:28:51.780 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 6s (isPaused=false)
+12-08 08:28:52.783 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 7s (isPaused=false)
+12-08 08:28:53.817 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 8s (isPaused=false)
+12-08 08:28:54.865 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 9s (isPaused=false)
+12-08 08:28:55.867 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 10s (isPaused=false)
+12-08 08:28:56.871 16159 16159 D MiniSpireExp1: [BattleTimer-LEAK] TICK 11s (isPaused=false)

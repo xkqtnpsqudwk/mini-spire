@@ -1,0 +1,4 @@
+﻿--------- beginning of main
+12-08 08:33:15.846 16404 16404 D MiniSpireExp2: [DrawPhaseRead] char_player_idle recompose=1
+12-08 08:33:15.846 16404 16404 D MiniSpireExp2: [DrawPhaseRead] enemy_slime_idle recompose=1
+12-08 08:33:15.847 16404 16404 D MiniSpireExp2: [DrawPhaseRead] ui_energy_orb_sheet recompose=1
