@@ -1,5 +1,6 @@
 package com.example.afinal.ui.components
 
+import android.util.Log
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.tween
@@ -75,6 +76,7 @@ import com.example.afinal.ui.viewmodel.CombatEffectEvent
 import com.example.afinal.ui.viewmodel.CombatTarget
 import com.example.afinal.ui.viewmodel.CombatantUiModel
 import com.example.afinal.ui.viewmodel.IntentUiModel
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 
 @Composable
@@ -536,6 +538,8 @@ fun CombatantDisplay(
 
     LaunchedEffect(latestEffect?.eventId) {
         val effect = latestEffect ?: return@LaunchedEffect
+        Log.d("MiniSpireCoroutine", "[CombatVfx:$targetSide] START event=${effect.eventId} vfx=${effect.vfxStyle}")
+        try {
 
         val isAttacker = (targetSide == CombatTarget.PLAYER && effect.isPlayerAttacking) ||
             (targetSide == CombatTarget.ENEMY && effect.isEnemyAttacking)
@@ -684,6 +688,11 @@ fun CombatantDisplay(
             popupY.animateTo(-34f, tween(520))
             popupAlpha.animateTo(0f, tween(220))
             activeVfx = null
+        }
+        Log.d("MiniSpireCoroutine", "[CombatVfx:$targetSide] END event=${effect.eventId}")
+        } catch (e: CancellationException) {
+            Log.d("MiniSpireCoroutine", "[CombatVfx:$targetSide] CANCELLED event=${effect.eventId}")
+            throw e
         }
     }
 
